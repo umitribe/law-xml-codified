@@ -3,8 +3,8 @@
   <heading>Upper Mattaponi Tribal Code of Law</heading>
   <meta>
     <effective>0001-01-01</effective>
-    <recency through="2026-10-24">
-      <doc id="Upper Mattaponi Tribe Bill No. 2026-03" type="resolution"/>
+    <recency through="2026-12-18">
+      <doc id="Upper Mattaponi Tribe Bill No. 2026-05" type="resolution"/>
     </recency>
   </meta>
   <xi:include href="./1.xml"/>
@@ -178,6 +178,2178 @@
       </section>
       <annotation app="2026-10-24" doc="Upper Mattaponi Tribe Bill No. 2026-03" eff="2026-10-24" path="§1" target-path="5" type="History"/>
     </container>
+  </container>
+  <container>
+    <prefix>Title</prefix>
+    <num>10</num>
+    <heading>Companies</heading>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>1</num>
+      <heading>General Provisions</heading>
+      <section>
+        <num>101</num>
+        <heading>Short Title.</heading>
+        <text>This Act shall be known and cited as "Upper Mattaponi Tribe Limited Liability Company Act."</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>102</num>
+        <heading>Definitions.</heading>
+        <para>
+          <num>(1)</num>
+          <text>"Administrator" means the Department of Records Management.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>"Articles of Organization" means the original documents filed to organize a Limited Liability Company, as amended or restated by certificates of correction, amendment, or merger, by restated articles, or by other instruments filed or issued under any statute.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>"Constituent" means a party to a plan of merger, including the Survivor.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>"Contribution" means anything of value that a Person contributes to the Limited Liability Company as a prerequisite for, or in connection with, ownership, including cash, property, services performed, or a promissory note or other binding obligation to contribute cash or property, or to perform services.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>"Corporation" means any Corporation formed under Upper Mattaponi Law or under the law of another jurisdiction and its corresponding regulations.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>"Day" means a calendar day not including weekends, Tribal government holidays, or any other day where the government of the Tribe is closed.</text>
+        </para>
+        <para>
+          <num>(7)</num>
+          <text>"Distribution" means a direct or indirect transfer of money or other property or the incurrence of indebtedness by a Limited Liability Company to or for the benefit of its Owners or assignees of its Owners in respect of the Owners' ownership Interests.</text>
+        </para>
+        <para>
+          <num>(8)</num>
+          <text>"Electronic Transmission" or "Electronically Transmitted" means any form of communication that meets all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>It does not directly involve the physical transmission of paper.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>It creates a record that may be retained and retrieved by the recipient.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>It may be directly reproduced in paper form by the recipient through an automated process.</text>
+          </para>
+        </para>
+        <para>
+          <num>(9)</num>
+          <text>"Limited Liability Company" or "Company" means an entity that is an unincorporated membership organization formed under this Act.</text>
+        </para>
+        <para>
+          <num>(10)</num>
+          <text>"Majority in Interest" means a majority of votes as allocated by an Operating Agreement, or by the statute in the absence of an allocation by Operating Agreement, and held by Owners entitled to vote on a matter submitted for a vote by Owners.</text>
+        </para>
+        <para>
+          <num>(11)</num>
+          <text>"Manager" or "Managers" means a Person or Persons designated to manage the Limited Liability Company pursuant to a provision in the Articles of Organization stating that the business is to be managed by or under the authority of Managers.</text>
+        </para>
+        <para>
+          <num>(12)</num>
+          <text>"Member" or "Owner" means a Person that is a member of a Limited Liability Company or has ownership interest in a Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(13)</num>
+          <text>"Membership Interest," "Ownership Interest," or "Interest" means an Owner's rights in the Limited Liability Company, including, but not limited to, any right to receive Distributions of the Limited Liability Company's assets and any right to vote or participate in management.</text>
+        </para>
+        <para>
+          <num>(14)</num>
+          <text>"Operating Agreement" means the written agreement between all of the Owners of a Limited Liability Company, including a sole Owner, pertaining to the ownership, governance, business, affairs, management, or operation of the Limited Liability Company and the rights and duties of its Owners, Managers, and other authorized persons under this Act. The term includes any provision in the Articles of Organization pertaining to the affairs of the Limited Liability Company and the conduct of its business.</text>
+        </para>
+        <para>
+          <num>(15)</num>
+          <text>"Organizer(s)" means the Person(s) who signs and delivers the Articles of Organization for filing to the Administrator.</text>
+        </para>
+        <para>
+          <num>(16)</num>
+          <text>"Person" means an individual, partnership, Limited Liability Company, trust, custodian, estate, association, corporation, governmental entity, or any other legal entity.</text>
+        </para>
+        <para>
+          <num>(17)</num>
+          <text>"Surviving Company," "Surviving Entity," or "Survivor" means the Constituent that survives a merger, as identified in the certificate of merger.</text>
+        </para>
+        <para>
+          <num>(18)</num>
+          <text>"Tribe" means the Upper Mattaponi Tribe.</text>
+        </para>
+        <para>
+          <num>(19)</num>
+          <text>"Tribal Corporation" means a corporation incorporated under Upper Mattaponi Law.</text>
+        </para>
+        <para>
+          <num>(20)</num>
+          <text>"Tribal Council" means the Tribal Council of the Upper Mattaponi Tribe.</text>
+        </para>
+        <para>
+          <num>(21)</num>
+          <text>"Trial Court" means the Trial Court of the Upper Mattaponi Tribe.</text>
+        </para>
+        <para>
+          <num>(22)</num>
+          <text>"Tribal Entity" includes the Tribe, a general partnership, limited partnership, a Limited Liability Company, a trust, an estate, an association, a corporation, a program, a department, an administrative agency or any other legal, commercial or governmental entity of the Tribe.</text>
+        </para>
+        <para>
+          <num>(23)</num>
+          <text>"Tribal Service Area" is the area defined in the Thomasina E. Jordan Indian Tribes of Virginia Federal Recognition Act of 2017, 115 P.L. 121, § 303(b)(2).</text>
+        </para>
+        <para>
+          <num>(24)</num>
+          <text>"Vote" means an affirmative vote, approval, or consent.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>103</num>
+        <heading>Sovereign Immunity.</heading>
+        <text>By the adoption of this Act, the Tribe does not waive its sovereign immunity or consent to suit in any court, federal, tribal or state, and neither the adoption of this Act, nor the incorporation of any Limited Liability Company hereunder, shall by itself be construed to be a waiver of the sovereign immunity of the Tribe or a consent to suit against the Tribe in any court.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>104</num>
+        <heading>Applicable Law.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The Companies organized and created under this Act shall be subject to all laws of the Tribe, including this Act. By organizing and creating a Company under this Act, the Company and its Owners shall be considered to have entered into a consensual relationship with the Tribe and agree to be subject to the full extent of the Tribe's legislative, regulatory, and adjudicatory jurisdiction.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Tribe reserves the right to amend or repeal all or part of this Act at any time and all Limited Liability Companies subject to this Act shall be governed by such amendment or repeal.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Unless displaced by particular provisions within this Act, the principles of law and equity shall supplement this Act. This Act shall be construed in a way that gives maximum effect to the principle of freedom of contract and of enforcing Operating Agreements.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>105</num>
+        <heading>Severability.</heading>
+        <text>If any provision of this Act or its application to any person or circumstances is held invalid, the invalidity does not affect other provisions or applications of the Act that can be given effect without the invalid provision or application.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>106</num>
+        <heading>Documents; signatures; requirements.</heading>
+        <para>
+          <num>(1)</num>
+          <text>One or more Persons organizing a Limited Liability Company shall sign the original Articles of Organization as Organizers. The articles shall state the names of the Organizers beneath or opposite their signatures.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Any document other than original Articles of Organization required or permitted to be filed under this Act that this Act requires be executed on behalf of the Limited Liability Company shall be signed by a Manager of the Company if management is vested in one (1) or more Managers, by at least one (1) Owner if management remains in the Owners, or by any authorized agent of the Company.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>A Person may sign a document under this section as an authorized agent of a Limited Liability Company. If the authorization is pursuant to a power of attorney, the power of attorney authorizing the signing of the document by the Person must be filed with the Administrator as an attachment to the signed document. A document signed by a Person under this subsection as an authorized agent of a Limited Liability Company shall state the capacity of the Person signing the document and provide documents evidencing such capacity.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>107</num>
+        <heading>Documents; filing; delivery; endorsement; returning copy; inspection by public; copies admissible in evidence; effective date; form; fees.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A document required or permitted to be filed under this Act shall be submitted by delivering the document to the Administrator together with the fees and accompanying documents required by law. The Administrator may establish a procedure for accepting delivery of a document submitted under this subsection by electronic mail or other Electronic Transmission.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If a document submitted under subsection (1) of this section substantially conforms to the requirements of this Act, the Administrator shall endorse upon it the word "filed" with their official title and the date of receipt and of filing and shall file and index the document or a photostatic, micrographic, photographic, optical disc media, or other reproduced copy in their office. If requested at the time of the delivery of the document to their office, the Administrator shall include the hour of filing in the endorsement on the document.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The Administrator shall maintain original documents filed under subsection (2) of this section, and return a copy to the Person who submitted it for filing. The Administrator shall mark the filing date on the original and, if the document was submitted by electronic mail or other Electronic Transmission, may provide proof of the filing date to the Person who submitted the document for filing in another manner determined by the Administrator.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>The records and files of Limited Liability Companies required to be filed with the Administrator under this Act shall be open to reasonable inspection by the public, provided that such records and files are not otherwise exempt from disclosure under the Tribe's laws, policies, or procedures. The Administrator may maintain the records or files either in their original form or in a photostatic, micrographic, photographic, optical disc media, or other reproduced form.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>The Administrator may make copies of any documents filed under this Act or any predecessor act by a photostatic, micrographic, photographic, optical disc media, or other process. A photostatic, micrographic, photographic, optical disc media, or other reproduced copy certified by the Administrator, including a copy sent by electronic mail or other Electronic Transmission, is considered an original for all purposes and is admissible in evidence in like manner as an original.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>A document filed under subsection (2) of this section is effective upon receipt by the Administrator.</text>
+        </para>
+        <para>
+          <num>(7)</num>
+          <text>The Administrator may require that a Person submit a document described in subsection (1) of this section on a form prescribed by the Administrator.</text>
+        </para>
+        <para>
+          <num>(8)</num>
+          <text>The Administrator may establish expedited filing procedures and shall charge reasonable non-refundable fees for expedited processing as established by regulation, administrative rule, or a fee schedule approved by the Tribal Council. The fees may vary according to the level of expedited service requested.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>108</num>
+        <heading>Failure to promptly file document; notice of refusal to file; judicial review.</heading>
+        <para>
+          <num>(1)</num>
+          <text>If the Administrator fails promptly to file a document submitted for filing under this Act, the Administrator, within ten (10) days after receipt from the Person submitting the document for filing of a written request for the filing of the document, shall give to that Person written notice of the refusal to file that states the reasons for the failure to file the document. If the document was originally submitted by Electronic Transmission, the Administrator may give the written notice by Electronic Transmission.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>A Person may seek judicial review of the Administrator's decision from the Trial Court.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>109</num>
+        <heading>Documents; inaccurate record or defective execution; certificate of correction; filing; signature; contents; effective date of corrected document.</heading>
+        <para>
+          <num>(1)</num>
+          <text>If a document relating to a Limited Liability Company filed with the Administrator under this Act was at the time of filing an inaccurate record of the action referred to in the document, or was defectively or erroneously executed, or was electronically transmitted and the Electronic Transmission was defective, the document may be corrected by filing with the Administrator a certificate of correction on behalf of the Company.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The certificate shall be signed as provided by this Act in the same manner as required for the original document being corrected.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The certificate shall set forth the name of the Company, the date the document to be corrected was filed by the Administrator, the provision in the document as it should have originally appeared, an explanation for the reason for the correction, and if the execution was defective, the proper execution.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>The corrected document is effective in its corrected form as of its original filing date except as to a Person who relied upon the inaccurate portion of the document and was as a result of the inaccurate portion of the document adversely affected by the correction.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>The acceptance and filing of a document by the Administrator under this Act does not constitute a determination or certification that the information contained therein is accurate. The Administrator and the Tribe shall not be liable for accepting or filing a document that is inaccurate, incomplete, defectively executed, or otherwise subject to correction under this section, provided the Administrator acted in good faith in performing the duties required by this Act.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>2</num>
+      <heading>Formation</heading>
+      <section>
+        <num>201</num>
+        <heading>Limited Liability Company; purpose.</heading>
+        <text>A Limited Liability Company may be formed under this Act for any lawful purpose for which a Corporation or a partnership could be formed, except as otherwise provided by law.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>202</num>
+        <heading>Limited Liability Company; formation; filing as evidence that all conditions performed; exception; duration.</heading>
+        <para>
+          <num>(1)</num>
+          <text>One or more Persons, who may or may not become Owners, may be the Organizers of a Limited Liability Company by filing executed Articles of Organization.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The existence of the Limited Liability Company begins on the effective date of the Articles of Organization under <cite path="10|§204">Section 204</cite>. Filing is conclusive evidence that all conditions precedent required to be performed under this Act are fulfilled and that the Company is formed under this Act. The maximum duration of the Limited Liability Company is perpetual unless otherwise provided in the Articles of Organization.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Until otherwise provided by amendment to this Act, only a Tribally Owned Limited Liability Company may be formed under this Act.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>203</num>
+        <heading>Tribe as Owner.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The Tribe shall form or become an Owner of a Tribally-owned Limited Liability Company formed under this Act only upon approval of such action by the Tribal Council.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If the Tribe or a Tribal Entity is an Owner of a Limited Liability Company formed under this Act, any action which the Tribe is required or permitted to take with respect to any vote, approval, consent, appointment, direction, or other matter shall be taken in accordance with the Tribal Council's procedures and resolutions or, as to actions related to the Managers of a Manager-managed Limited Liability Company, as stated in the Limited Liability Company's Operating Agreement approved by the Tribal Council.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>If the Tribe is the sole Owner of a Limited Liability Company formed under this Act, such Tribally owned Limited Liability Company shall possess all of the privileges and immunities of the Tribe, including the Tribe's sovereign immunity from suit except to the extent otherwise provided in its Operating Agreement.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>If the Tribe or a Tribal Entity is an Owner with a Majority in Interest in a Limited Liability Company formed under this Act, such Limited Liability Company may possess the privileges and immunities of the Tribe, including sovereign immunity from suit, to the extent allowed by Federal law, this Act, or the Limited Liability Company's Operating Agreement.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>In no event shall any Manager not an Owner of a Limited Liability Company in which the Tribe is an Owner, bind the Tribe in any manner; provided that the Tribe's interest as an Owner may be bound by Manager or Owner actions as stated in this Act and the Operating Agreement of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>Nothing contained in this Act shall be construed as creating any liability or waiving of sovereign immunity of the Tribe in any manner; provided that the assets of the Limited Liability Company in which the Tribe holds an interest may be subject to liabilities and claims unless otherwise provided herein. In no event shall any action taken by the Tribe as Owner concerning the exercise of any right or privilege or discharge of any duty with respect to an interest in an Limited Liability Company be construed as a waiver of immunity or creation of a liability on the part of the Tribe separate and apart from its interests as an Owner of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(7)</num>
+          <text>For all Tribally owned Limited Liability Companies, the additional provisions of <cite path="10|9">Chapter 9</cite> of this Act shall apply.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>204</num>
+        <heading>Articles of Organization; contents.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The Articles of Organization shall contain all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>The name of the Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The purposes for which the Limited Liability Company is formed. It is sufficient to state substantially, alone or with specifically enumerated purposes, that the Limited Liability Company may engage in any activity for which Limited Liability Companies may be formed under this Act.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>The street address, and the mailing address if different from the street address, of the Limited Liability Company's initial registered office and the name of its initial registered agent at that address.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>If the business of the Limited Liability Company is to be managed by Managers, a statement that the business is to be managed by or under the authority of Managers.</text>
+          </para>
+          <para>
+            <num>(e)</num>
+            <text>The maximum duration of the Limited Liability Company, if other than perpetual.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Articles of Organization may contain any provision not inconsistent with this Act or another statute of the Tribe, including any provision that is required or permitted to be in an Operating Agreement under this Act.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The Articles of Organization need not set out the powers of the Limited Liability Company as described in <cite path="10|§212">section 212</cite> of this Chapter.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>205</num>
+        <heading>Limited Liability Company; name; requirements; rights.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The name of a Limited Liability Company shall contain the words "Limited Liability Company," or the abbreviation "L.L.C." or "L.C.," with or without periods or other punctuation.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The name of a Limited Liability Company formed under or subject to this Act shall conform to all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>Shall not contain a word or phrase, or abbreviation or derivative of a word or phrase, that indicates or implies that the Company is formed for a purpose other than the purpose or purposes permitted by its Articles of Organization.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>Shall not contain the word "corporation" or "incorporated" or the abbreviation "corp." or "Inc."</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>Shall distinguish the name in the records in the office of the Administrator from all of the following:</text>
+            <para>
+              <num>(i)</num>
+              <text>The name of a Limited Liability Company formed under Upper Mattaponi Law or registered to do business within the Upper Mattaponi Tribe.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>The name of a Corporation formed under Upper Mattaponi Law or registered to do business within the Upper Mattaponi Tribe.</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>A name reserved, registered, or assumed under this Act.</text>
+            </para>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>If the name is for a non-Tribally owned Limited Liability Company, the name shall not contain any words or phrases that imply a relationship with the Upper Mattaponi Tribe.</text>
+          </para>
+          <para>
+            <num>(e)</num>
+            <text>Shall not contain a word or phrase, an abbreviation, or derivative of a word or phrase, the use of which is prohibited or restricted by any other applicable statute.</text>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The fact that a Limited Liability Company name complies with this section does not create substantive rights to the use of the name.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>206</num>
+        <heading>Reserving right to use of name; application; transfer of right.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A Person may reserve the right to use  a Limited Liability Company name by executing and filing with the Administrator an application to reserve the name. If the Administrator finds that the name is available for use, the Administrator shall reserve it for exclusive use of the applicant for a period expiring at the end of the sixth full calendar month following the month in which the application was filed.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The right to exclusive use of a reserved name may be transferred to another Person by filing a notice of the transfer, executed by the applicant for whom the name was reserved, and stating the name and address of the transferee.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>207</num>
+        <heading>Transacting business under assumed name; certificate; effective period; extension; notice of expiration; rights not created; same name assumed in partnership or joint venture; transfer of assumed name to Survivor; use of name by Surviving Company; assumed name of converted Company; certificate of conversion.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A Limited Liability Company may transact business under an assumed name or names other than its name as set forth in its Articles of Organization or Certificate of Authority, if not precluded from use of the assumed name or names under this Act, by filing a certificate stating the true name of the Company and the assumed name or names under which business is to be transacted.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>A certificate of assumed name is effective, unless terminated by filing a certificate of termination or by the dissolution or withdrawal of the Company, for a period expiring on December 31 of the fifth full calendar year following the year in which the certificate of assumed name was filed. The certificate of assumed name may be extended for additional consecutive periods of five (5) full calendar years each by filing a similar certificate of assumed name not earlier than ninety (90) days before the expiration of the initial or any subsequent five (5) year period.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The Administrator shall notify a Limited Liability Company of the impending expiration of a certificate of assumed name not later than ninety (90) days before the expiration of the initial or any subsequent 5-year period described in subsection (2) of this section.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Filing a certificate of assumed name under this section does not create substantive rights to the use of a particular assumed name.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>An assumed name need not be unique, but the Administrator may refuse to accept a certificate if the name is identical or deceptively similar to an existing registered assumed name and the use of the name is reasonably likely to cause confusion regarding the identity of the business.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>A Limited Liability Company participating in a merger, or any other entity participating in a merger under <cite path="10|8">Chapter 8</cite> of this Act, may transfer to the Survivor the use of an assumed name for which a certificate of assumed name is on file with the Administrator before the merger, if the transfer of the assumed name is noted in the certificate of merger as provided in <cite path="10|8">Chapter 8</cite> of this Act, or other applicable statute. The use of an assumed name transferred under this subsection may continue for the remaining effective period of the certificate of assumed name on file before the merger and the Survivor may terminate or extend the certificate in accordance with subsection (2) of this section.</text>
+        </para>
+        <para>
+          <num>(7)</num>
+          <text>A Limited Liability Company surviving a merger may use as an assumed name the name of a merging Limited Liability Company, or the name of any other entity participating in the merger under <cite path="10|8">Chapter 8</cite> of this Act, by filing a certificate of assumed name under subsection (1) of this section or by providing for the use of the assumed name in the certificate of merger. The surviving Limited Liability Company may also file a certificate of assumed name under subsection (1) of this section or provide in the certificate of merger for the use of an assumed name of a merging entity not transferred pursuant to subsection (6) of this section. A provision in the certificate of merger pursuant to this subsection is treated as a new certificate of assumed name.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>208</num>
+        <heading>Maintaining registered office and registered agent; service of process, notice, or demand; appointment of agent; annual statement; service of process by mail.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Each Limited Liability Company authorized to transact business in the Tribe's Service Area shall have and continuously maintain both of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>A registered office that may, but need not be, the same as its place of business.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>A registered agent. The registered agent may be either an individual resident in the Tribe's Service Area whose business office or residence is identical with the registered office or any of the following having a business office identical with the registered office:</text>
+            <para>
+              <num>(i)</num>
+              <text>A Corporation.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>A Limited Liability Company.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The registered agent appointed by a Limited Liability Company is an agent of the Company upon whom any process, notice, or demand required or permitted by law to be served upon the Company may be served.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>A Limited Liability Company authorized to transact business under this Act shall file with the Administrator an annual statement by September 30 of each year containing the name of its registered agent and the address of its registered office.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>If a Limited Liability Company fails to appoint or maintain an agent for service of process, or the agent for service of process cannot be found or served through the exercise of reasonable diligence, service of process may be made by delivering or mailing by registered mail to the Administrator a summons and copy of the complaint.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>209</num>
+        <heading>Certificate of good standing.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Except as provided in this section, from the effective date of the Articles of Organization as provided in <cite path="10|§204">section 204</cite> of this Chapter until dissolution for a Limited Liability Company, a Limited Liability Company is entitled to issuance by the Administrator, upon request, of a certificate of good standing. A certificate of good standing issued to a Limited Liability Company shall state that it has been validly organized as a Limited Liability Company, that it is validly in existence under the laws of the Tribe, and that it has satisfied all  annual filing obligations.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If a Limited Liability Company authorized to transact business in the Tribe fails to file an annual statement required by <cite path="10|§208">section 208</cite> of this Chapter for two (2) consecutive years, the Administrator shall notify the Company of the consequences of the failure to file under subsection (3) of this section.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>If a Limited Liability Company does not file all annual statements it has failed to file, and the applicable fees, within sixty (60) days after the Administrator's notice under subsection (2) of this section is sent, the Limited Liability Company is not in good standing. A Limited Liability Company that is not in good standing is not entitled to issuance by the Administrator of a certificate of good standing described in subsection (1) of this section, the name of the Company is available for use by another entity filing with the Administrator, and the Administrator shall not accept for filing any document submitted by the Limited Liability Company other than a certificate of restoration of good standing provided for in subsection (4) of this section. A Limited Liability Company that is not in good standing remains in existence and may continue to transact business in the Tribe.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>A Limited Liability Company authorized to transact business in the Tribe that is not in good standing under subsection (3) of this section may file a certificate of restoration of good standing, accompanied by the annual statements and fees for all of the years for which they were not filed and paid, and the fee for filing the certificate of restoration of good standing. The certificate shall include all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>The name of the Limited Liability Company at the time it ceased to be in good standing. If that name is not available when the certificate of restoration of good standing is filed, the Limited Liability Company shall select a new name that complies with <cite path="10|§205">section 205</cite> of this Chapter. The new name shall be the name of the Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The name of the Limited Liability Company's current registered agent and the address of the current registered office.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>A statement that the certificate is accompanied by the annual statements and applicable fees for all of the years for which statements were not filed and fees were not paid.</text>
+          </para>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>210</num>
+        <heading>Registered agent; resignation; notice; appointment of successor; termination of appointment.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A registered agent of a Limited Liability Company may resign as agent upon filing a written notice of resignation with the Administrator and with an Owner or Manager of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Company shall promptly appoint a successor registered agent.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The appointment of the resigning agent terminates thirty (30) days after the date the notice is filed with the Administrator or upon the appointment of a successor, whichever occurs first.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>211</num>
+        <heading>Changing registered office or registered agent; statement; filing; contents; changing business or residence address of registered agent.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A Limited Liability Company authorized to transact business under this Act may change its registered office or registered agent, or both, upon filing with the Administrator a statement executed and setting forth all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>The name of the Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The address of its then registered office and the new address if the registered office is to be changed.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>The name of its then registered agent and the name of the successor if the registered agent is to be changed.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>A statement that the address of the registered office and the address of the registered agent are identical.</text>
+          </para>
+          <para>
+            <num>(e)</num>
+            <text>A statement that the change was authorized in accordance with an Operating Agreement, or, if not provided for in an Operating Agreement, by affirmative vote of a majority of the Owners voting in accordance with <cite path="10|§402">section 402</cite> of this Act or Managers voting in accordance with <cite path="10|§505">section 505</cite> of this Act.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If a registered agent changes its business or residence address, the registered agent may change the address of the registered office of the Limited Liability Company by filing a statement as required in subsection (1) of this section and mailing a copy of the statement to the Limited Liability Company. The statement need only be signed by the registered agent and need not contain the statement required by subsection (1)(e) of this section.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>212</num>
+        <heading>Limited Liability Company; powers.</heading>
+        <text>Subject to the limitations provided in this Act or its Articles of Organization, a Limited Liability Company has all powers necessary or convenient to effect any purpose for which the Company is formed, including all powers granted to Corporations, including to consent to be sued, complain and defend in its name; provided, however, that if a Limited Liability Company is Tribally owned, or wholly owned by another entity which itself is wholly owned by the Tribe, it shall be entitled to and shall enjoy the Tribe's sovereign immunity from suit unless the Operating Agreement otherwise provides.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>213</num>
+        <heading>Validity of action or transfer of property; asserting lack of capacity or power.</heading>
+        <para>
+          <num>(1)</num>
+          <text>An act of a Limited Liability Company and a transfer of real or personal property to or by a Limited Liability Company, otherwise lawful, is not invalid because the Company was without capacity or power to do the act or make or receive the transfer, except that the lack of capacity or power may be asserted in any of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>In an action by an Owner against the Company to enjoin the doing of an act or the transfer of real or personal property by or to the Company.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>In an action by or in the right of the Company to procure a judgment in its favor against an incumbent or former Owner or Manager of the Company for loss or damage due to an unauthorized act of that Owner or Manager.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>In an action or special proceeding by the Tribe to dissolve the Company or to enjoin it from the transaction of unauthorized business.</text>
+          </para>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>214</num>
+        <heading>Registered office or principal place of business; documents required to be kept.</heading>
+        <text>A Limited Liability Company shall keep at its registered office or principal place of business all of the following:</text>
+        <para>
+          <num>(a)</num>
+          <text>A current list of the full name and last known address of each Owner and Manager.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A copy of the articles or restated Articles of Organization, together with any amendments to the articles.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Copies of the Limited Liability Company's federal, state, and local tax returns and reports, if any, for the three (3) most recent years.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Copies of any financial statements of the Limited Liability Company for the three (3) most recent years.</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>Copies of Operating Agreements.</text>
+        </para>
+        <para>
+          <num>(f)</num>
+          <text>Copies of records that would enable an Owner to determine the Owners' relative shares of the Limited Liability Company's Distributions and the Owners' relative voting rights.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>215</num>
+        <heading>Conflict between Articles of Organization and Operating Agreement.</heading>
+        <text>If there is a conflict between the Articles of Organization and an Operating Agreement of a Limited Liability Company, the Articles of Organization shall control.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>216</num>
+        <heading>Limited Liability Company; powers.</heading>
+        <text>Except as otherwise provided in an Operating Agreement, a Limited Liability Company may do any of the following:</text>
+        <para>
+          <num>(a)</num>
+          <text>Indemnify, hold harmless, and defend an Owner, Manager, or other Person from and against any and all losses, expenses, claims, and demands sustained by that Person, except that the Company may not indemnify a Person for conduct described in <cite path="10|§507|(1)">section 507(1)</cite>,                <cite path="10|§507|(2)">(2)</cite>, or <cite path="10|§507|(3)">(3)</cite> of this Act.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Purchase and maintain insurance on behalf of an Owner, Manager, or other Person against any liability or expense asserted against or incurred by that Person, whether or not the Company may indemnify that Person under subsection (a).</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>217</num>
+        <heading>Liability to third parties.</heading>
+        <text>The debts, obligations, and liabilities of a Limited Liability Company, whether arising in contract, tort, or otherwise, shall be solely the debts, obligations, and liabilities of the Limited Liability Company. Except as otherwise specifically provided in this Act, an Owner or Manager of a Limited Liability Company is not personally liable for any debt, obligation, or liability of a Limited Liability Company, as defined in the Operating Agreement.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>3</num>
+      <heading>Finance and Distributions</heading>
+      <section>
+        <num>301</num>
+        <heading>Owners; Contribution.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A Contribution of an Owner to a Limited Liability Company may consist of any tangible or intangible property or benefit to the Company, including cash, property, services performed, promissory notes, contracts for services to be performed, or other binding obligation to contribute cash or property or to perform services.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>A Contribution of an obligation to contribute cash or property or to perform services may be exchanged for a present ownership Interest or for a future ownership Interest, including a future profits interest, as provided in an Operating Agreement.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>302</num>
+        <heading>Promise by Owner to contribute; enforcement; obligation to perform; rights of Company; compromising obligation; enforcement by creditor of original Owner's obligation.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A promise by an Owner to contribute to the Limited Liability Company is not enforceable unless the promise is in writing and signed by the Owner.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Unless otherwise provided in an Operating Agreement, an Owner is obligated to the Limited Liability Company to perform any enforceable promise to contribute cash or property or to perform services, even if the Owner is unable to perform because of death, disability, or other reason. If an Owner does not make the required Contribution of property or services, the Owner is obligated, at the option of the Limited Liability Company, to contribute cash equal to that portion of value of the stated Contribution that is not made.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The rights of the Limited Liability Company under subsection (2) of this section are in addition to any other rights that the Limited Liability Company may have under an Operating Agreement or applicable law.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Unless otherwise provided in an Operating Agreement, an Owner's obligation to make a Contribution or to return money or other property paid or distributed in violation of this Act may be compromised only upon the unanimous vote of the Owners of the Limited Liability Company entitled to vote. Notwithstanding a compromise of an Owner's obligation, a creditor of a Limited Liability Company who extends credit or otherwise acts in reliance on the Owner's obligation after the Owner signs a writing that reflects the obligation and before the amendment of the writing to reflect the compromise may enforce the Owner's original obligation.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>303</num>
+        <heading>Distribution of assets; allocation; manner; basis.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Distributions of cash or other assets of a Limited Liability Company shall be allocated among the Owners and among classes of Owners in the manner provided in an Operating Agreement. If an Operating Agreement does not provide for an allocation, Distributions shall be allocated as follows:</text>
+          <para>
+            <num>(a)</num>
+            <text>Prior to the effective date of this Act, on the basis of the value, as stated in the records the Limited Liability Company is required to keep or as determined by any other reasonable method, of the Contributions made by each Owner to the extent that the Contributions have been received by the Limited Liability Company and have not been returned.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>After the effective date of this Act, except as otherwise provided in subsection (2) of this section, in equal shares to all Owners. An Ownership Interest held by two (2) or more Persons, whether as fiduciaries, Owners of a partnership, tenants in common, joint tenants, tenants by the entirety, or otherwise, is considered as held by one (1) Owner for an allocation under this subsection (1)(b).</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If a Limited Liability Company in existence before the effective date of this Act allocated Distributions on the basis of subsection (1)(a) of this section, the Limited Liability Company shall continue to allocate Distributions pursuant to subsection (1)(a) of this section until the allocation is changed by an Operating Agreement.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>304</num>
+        <heading>Distribution; conditions for receiving.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Except as otherwise provided in this Act and subject to subsection (2) of this section, an Owner is entitled to receive a Distribution from a Limited Liability Company before the withdrawal of the Owner from the Limited Liability Company or before the dissolution and winding up of the Limited Liability Company to the extent and at the times or upon the happening of the events specified in an Operating Agreement.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If an Operating Agreement does not address an Owner's right to receive a Distribution before the withdrawal of the Owner from the Limited Liability Company or before the dissolution and winding up of the Limited Liability Company, the unanimous approval of the Owners is required for any Distribution to that Owner.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>305</num>
+        <heading>Distributions to withdrawing Owner.</heading>
+        <text>Until the effective date of withdrawal, a withdrawing Owner shall share in any Distribution made in accordance with <cite path="10|§303">section 303</cite> of this Act. An Operating Agreement may provide for an additional Distribution to a withdrawing Owner. If a provision in an Operating Agreement permits withdrawal but is silent on an additional withdrawal Distribution, an Owner withdrawing in accordance with the Operating Agreement is entitled to receive as a Distribution, within a reasonable time after withdrawal, the fair value of the Owner's interest in the Limited Liability Company as of the date of withdrawal based upon the Owner's share of Distributions as determined under <cite path="10|§303">section 303</cite> of this Act.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>306</num>
+        <heading>Distributions; demand, acceptance, and receipt of Distribution; form.</heading>
+        <text>Except as provided in an Operating Agreement, an Owner, regardless of the nature of the Owner's Contribution, has no right to demand and receive a Distribution from a Limited Liability Company in any form other than cash, and an Owner may not be compelled to accept from a Limited Liability Company a Distribution of an asset in kind to the extent that the percentage of the asset distributed to the Owner exceeds a percentage of that asset that is equal to the percentage in which the Owner shares in Distributions from the Limited Liability Company.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>307</num>
+        <heading>Distributions prohibited under certain situations; exceptions; effect of Distribution under subsection (1); remedies available; future payments to withdrawing Owners; effect of subsection (1) on third party; asserting legal or equitable rights.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Except as otherwise provided in subsection (5) of this section, a Distribution shall not be made if, after giving the Distribution effect, one (1) or more of the following situations would occur:</text>
+          <para>
+            <num>(a)</num>
+            <text>The Limited Liability Company would not be able to pay its debts as they become due in the usual course of business.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The Limited Liability Company's total assets would be less than the sum of its total liabilities plus, unless an Operating Agreement provides otherwise, the amount that would be needed, if the Limited Liability Company were to be dissolved at the time of the Distribution, to satisfy the preferential rights of other Owners upon dissolution that are superior to the rights of the Owner or Owners receiving the Distribution.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Limited Liability Company may base a determination that a Distribution is not prohibited under subsection (1) of this section on financial statements prepared on the basis of accounting practices and principles that are reasonable under the circumstances, on a fair valuation, or on another method that is reasonable under the circumstances.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The effect of a Distribution under subsection (1) of this section is measured at the following times:</text>
+          <para>
+            <num>(a)</num>
+            <text>Except as provided in subsection (5) of this section, in the case of a Distribution to a withdrawing Owner, as of the earlier of: the date money or other property is transferred or debt incurred by the Limited Liability Company, or the date the Owner ceases to be an Owner.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>In the case of any other Distribution of indebtedness, as of the date the indebtedness is authorized if Distribution occurs within 120 days after the date of authorization, or the date the indebtedness is distributed if it occurs more than 120 days after the date of authorization.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>In all other cases, as of the date the Distribution is authorized if the payment occurs within 120 days after the date of authorization, or the date the payment is made if it occurs more than 120 days after the date of authorization.</text>
+          </para>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>At the time an Owner becomes entitled to receive a Distribution, the Owner has the status of, and is entitled to all remedies available to, a creditor of the Limited Liability Company with respect to the Distribution. A Company's indebtedness to an Owner incurred by reason of a Distribution made in accordance with this section is at parity with the Company's indebtedness to its general, unsecured creditors except as otherwise agreed.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>If the Limited Liability Company distributes an obligation to make future payments to a withdrawing Owner, and Distribution of the obligation would otherwise be prohibited under subsection (1) of this section at the time it is made, the Company may issue the obligation and the following apply:</text>
+          <para>
+            <num>(a)</num>
+            <text>The portion of the obligation that could have been distributed without violating subsection (1) of this section is indebtedness to the withdrawing Owner under subsection (4) of this section.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>All the following apply to the portion of the obligation that exceeds the amount of the obligation that is indebtedness to the withdrawing Owner under subsection (5)(a) of this section:</text>
+            <para>
+              <num>(i)</num>
+              <text>At any time prior to the due date of the obligation, payments of principal and interest may be made as a Distribution to the extent that a Distribution may then be made under this section.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>At any time on or after the due date, the obligation to pay principal and interest is considered distributed and treated as indebtedness described in subsection (4) of this section to the extent that a Distribution may then be made under this section.</text>
+            </para>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>Unless otherwise provided in an agreement with the withdrawing Owner, the obligation is considered a liability or debt for purposes of determining whether Distributions other than payments on the obligation may be made under this section, except for purposes of determining whether Distributions may be made to Owners having preferential rights superior to the rights of the withdrawing Owner.</text>
+          </para>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>The enforceability of a guaranty or other undertaking by a third party relating to a Distribution is not affected by the prohibition of the Distribution under subsection (1) of this section. If a claim is made to recover a Distribution made contrary to subsection (1) or if a violation of subsection (1) is raised as a defense to a claim based upon a Distribution, this section does not prevent the Person receiving the Distribution from asserting a right of rescission or other legal or equitable rights.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>308</num>
+        <heading>Distribution; violating Operating Agreement; liability of Owners or Managers; presumption of assent; knowledge of violation; Contribution; commencement of proceeding.</heading>
+        <para>
+          <num>(1)</num>
+          <text>An Owner or Manager that votes for or assents to a Distribution in violation of an Operating Agreement or <cite path="10|§303">section 303</cite> is personally liable, jointly and severally, to the Limited Liability Company for the amount of the Distribution that exceeds what could have been distributed without violating the Operating Agreement or <cite path="10|§303">section 303</cite> of this Chapter if it is established that the Owner or Manager did not comply with <cite path="10|§303">section 303</cite> of this Chapter.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>For purposes of liability under subsection (1) of this section, an Owner or Manager entitled to participate in a decision to make a Distribution is presumed to have assented to a Distribution unless the Owner or Manager does one (1) of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>Votes against the Distribution.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>Files a written dissent with the Limited Liability Company within a reasonable time after the Owner or Manager has knowledge of the decision.</text>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>An Owner that accepts or receives a Distribution with knowledge of facts indicating it is in violation of an Operating Agreement or <cite path="10|§303">section 303</cite> of this Chapter is liable to the Limited Liability Company for the amount the Owner accepts or receives that exceeds the Owner's share of the amount that could have been distributed without violating <cite path="10|§303">section 303</cite> of this Chapter or the Operating Agreement.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Each Owner or Manager held liable under subsection (1) of this section for an unlawful Distribution is entitled to Contribution from each other Owner or Manager who could be held liable under subsection (1) or (3) of this section. The Contribution of a Person held liable under both subsections (1) and (3) of this section shall not exceed the Person's liability under either subsection (1) or (3) of this section, whichever is greater.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>A proceeding under this section is barred unless commenced within two (2) years after the date on which the effect of the Distribution is measured under <cite path="10|§303">section 303</cite>.
+              </text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>4</num>
+      <heading>Owners</heading>
+      <section>
+        <num>401</num>
+        <heading>Owners; admission; liability for acts, debts, or obligations.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A Person may be admitted as an Owner of a Limited Liability Company in connection with the formation of the Limited Liability Company in any of the following ways:</text>
+          <para>
+            <num>(a)</num>
+            <text>If an Operating Agreement includes requirements for admission, by complying with those requirements.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>If an Operating Agreement does not include requirements for admission, if either of the following are met:</text>
+            <para>
+              <num>(i)</num>
+              <text>The Person signs the initial Operating Agreement.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>The Person's status as an Owner is reflected in the records, tax filings, or other written statements of the Limited Liability Company.</text>
+            </para>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>In any manner established in a written agreement of the Owners.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>A Person may be admitted as an Owner of a Limited Liability Company after the formation of the Limited Liability Company in any of the following ways:</text>
+          <para>
+            <num>(a)</num>
+            <text>If the Person is acquiring an Ownership Interest directly from the Limited Liability Company, by complying with the provisions of an Operating Agreement prescribing the requirements for admission or, in the absence of provisions prescribing the requirements for admission in an Operating Agreement, upon the unanimous vote of the Owners entitled to vote.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>If the Person is an assignee of an Ownership Interest.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>If the Person is becoming an Owner of a surviving Limited Liability Company as the result of a merger or conversion approved under this Act, as provided in the plan of merger or plan of conversion.</text>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>A Limited Liability Company may admit a Person as an Owner that does not contribute or incur an obligation to make a Contribution to the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Unless otherwise provided by law or in an Operating Agreement, a Person that is an Owner or Manager, or both, of a Limited Liability Company is not liable for the acts, debts, or obligations of the Limited Liability Company.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>402</num>
+        <heading>Owners; voting rights.</heading>
+        <para>
+          <num>(1)</num>
+          <text>An Operating Agreement may establish and allocate the voting rights of Owners and may provide that certain Owners or groups of Owners have only limited or no voting rights. If an Operating Agreement does not address voting rights then each Owner of a Limited Liability Company has one (1) vote. For purposes of this subsection (1), an Ownership Interest held by two (2) or more Persons, whether as fiduciaries, Owners of a partnership, tenants in common, joint tenants, tenants by the entirety, or otherwise, is considered held by one (1) Owner.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If an Ownership Interest that has voting rights is held by two (2) or more Persons, whether as fiduciaries, Owners of a partnership, tenants in common, joint tenants, tenants by the entirety, or otherwise, the voting of the interest shall be in accordance with the instrument or order appointing them or creating the relationship if a copy of that instrument or order is furnished to the Limited Liability Company. If an instrument or order is not furnished to the Limited Liability Company, one (1) of the following applies to the voting of that Ownership Interest:</text>
+          <para>
+            <num>(a)</num>
+            <text>If an Operating Agreement applies to the voting of the Ownership Interest, the vote shall be in accordance with that Operating Agreement.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>If an Operating Agreement does not apply to the voting of the Ownership Interest and only one (1) of the Persons that hold the Ownership Interest votes, that Person's vote determines the voting of the Ownership Interest.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>If an Operating Agreement does not apply to the voting of the Ownership Interest and two (2) or more of the Persons that hold the Ownership Interest vote, the vote of a majority determines the voting of the Ownership Interest, and if there is no majority, the voting of the Ownership Interest is divided among those voting.</text>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Only Owners of a Limited Liability Company, and not its Managers, may authorize the following actions:</text>
+          <para>
+            <num>(a)</num>
+            <text>The dissolution of the Limited Liability Company under <cite path="10|§702">section 702</cite>.
+                </text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>Merger of the Limited Liability Company under <cite path="10|8">Chapter 8</cite> of this Act.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>An amendment to the Articles of Organization.</text>
+          </para>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Except as otherwise provided in the Articles of Organization or an Operating Agreement, Owners have the voting rights provided in <cite path="10|§402">section 402</cite> regarding transactions in which a Manager or agent has an interest.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>Unless otherwise provided in an Operating Agreement, the sale, exchange, lease, or other transfer of all or substantially all of the assets of a Limited Liability Company, other than in the ordinary course of business, may be authorized only by a vote of the Owners entitled to vote.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>The Articles of Organization or an Operating Agreement may provide for additional voting rights of Owners of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(7)</num>
+          <text>Unless the vote of a greater percentage of Owners is required by this Act, the Articles of Organization, or an Operating Agreement, a vote of a Majority of the Owners entitled to vote is required to approve any matter submitted for a vote of the Owners.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>403</num>
+        <heading>Withdrawal of Owner; Distribution; expulsion.</heading>
+        <para>
+          <num>(1)</num>
+          <text>An Owner may withdraw from a Limited Liability Company only as provided in an Operating Agreement. An Owner withdrawing pursuant to an Operating Agreement may become entitled to a withdrawal Distribution as described in <cite path="10|§305">section 305</cite>.
+              </text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>An Operating Agreement may provide for the expulsion of an Owner or for other events the occurrence of which will result in a Person ceasing to be an Owner of the Limited Liability Company.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>5</num>
+      <heading>Management</heading>
+      <section>
+        <num>501</num>
+        <heading>Management vested in Owners.</heading>
+        <text>Unless the Articles of Organization state that the business of the Limited Liability Company is to be managed by one (1) or more Managers, the business of the Limited Liability Company shall be managed by the Owners, subject to any provision in an Operating Agreement restricting or enlarging the management rights and duties of any Owner or group of Owners. If management is vested in the Owners, both of the following apply:</text>
+        <para>
+          <num>(a)</num>
+          <text>The Owners are considered Managers for purposes of applying this Act, including <cite path="10|§506">section 506</cite> regarding the agency authority of Managers, unless the context clearly requires otherwise.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The Owners have, and are subject to, all duties and liabilities of Managers and to all limitations on liability and indemnification rights of Managers.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>502</num>
+        <heading>Managers; delegation; qualifications; number; notice of delegation.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The Articles of Organization may provide that the business of the Limited Liability Company shall be managed by or under the authority of one (1) or more Managers. The delegation of the management of a Limited Liability Company to Managers is subject to any provision in the Articles of Organization or in an Operating Agreement restricting or enlarging the management rights and duties of any Manager or group of Managers.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>An Operating Agreement may prescribe qualifications for Managers, including a requirement that the Managers be Owners.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The number of Managers shall be specified in or fixed in accordance with an Operating Agreement.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>If the Articles of Organization delegate management of a Limited Liability Company to Managers, the Articles of Organization constitute notice to third parties that Managers, not Owners, have the agency authority described in <cite path="10|§506">section 506</cite>.
+              </text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>503</num>
+        <heading>Managers; selection; vote; removal; notice.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A vote of a Majority in Interest of the Owners entitled to vote in accordance with <cite path="10|§505">section 505</cite> is required to select one (1) or more Managers to fill initial positions or vacancies.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Owners may remove one (1) or more Managers with or without cause unless an Operating Agreement provides that Managers may be removed only for cause.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The Owners may remove a Manager for cause only at a meeting called expressly for that purpose, and the Manager shall have reasonable advance notice of the allegations against that Manager and an opportunity to be heard at the meeting.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>504</num>
+        <heading>Managers; duties; action for failure to perform duties.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A Manager shall discharge the duties of Manager in good faith, with the care an ordinarily prudent individual in a like position would exercise under similar circumstances, and in a manner the Manager reasonably believes to be in the best interests of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>In discharging the Manager's duties, a Manager may rely on information, opinions, reports, or statements, including, but not limited to, financial statements or other financial data, if prepared or presented by any of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>One or more other Managers or Owners or employees of the Limited Liability Company whom the Manager reasonably believes to be reliable and competent in the matter presented.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>Legal counsel, public accountants, engineers, or other Persons as to matters the Manager reasonably believes are within the Person's professional or expert competence.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>A committee of Managers of which the Manager is not an Owner if the Manager reasonably believes the committee merits confidence.</text>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>A Manager is not entitled to rely on the information, opinions, reports, or statements described in subsection (2) of this section if the Manager has knowledge concerning the matter in question that makes reliance otherwise permitted by subsection (2) of this section unwarranted.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>A Manager is not liable for an action taken as a Manager or the failure to take an action if the Manager performs the duties of the Manager's office in compliance with this section.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>Except as otherwise provided in an Operating Agreement or by vote of the Owners pursuant to <cite path="10|§402">section 402</cite>, a Manager shall account to the Limited Liability Company and hold as trustee for it any profit or benefit derived by the Manager from any transaction connected with the conduct or winding up of the Limited Liability Company or from any personal use by the Manager of its property.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>An action against a Manager for failure to perform the duties imposed by this Act shall be commenced within three (3) years after the cause of action has accrued or within two (2) years after the cause of action is discovered or should reasonably have been discovered by the complainant, whichever occurs first.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>505</num>
+        <heading>Managers; voting requirements.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Except as otherwise provided in the Articles of Organization or an Operating Agreement, voting by Managers shall be as provided in this section.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If management of a Limited Liability Company is delegated to Managers under <cite path="10|§502">section 502</cite> and the Limited Liability Company has more than one (1) Manager, each Manager has one (1) vote and the vote of a majority of all Managers is required to decide or resolve any difference on any matter connected with carrying on the business of the Limited Liability Company that is within the scope of the Managers' authority.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>If management of a Limited Liability Company remains in the Owners, <cite path="10|§402">section 402</cite> applies to voting by the Owners.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>506</num>
+        <heading>Manager as agent.</heading>
+        <text>A Manager is an agent of the Limited Liability Company for the purpose of its business, and the act of a Manager, including the execution in the Limited Liability Company name of any instrument, that apparently carries on in the usual way the business of the Limited Liability Company binds the Limited Liability Company, unless both of the following apply:</text>
+        <para>
+          <num>(1)</num>
+          <text>The Manager does not have the authority to act for the Limited Liability Company in that particular matter.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Person with whom the Manager is dealing has actual knowledge that the Manager lacks authority to act or the Articles of Organization or this Act establishes that the Manager lacks authority to act.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>507</num>
+        <heading>Managers; eliminating or limiting liability; exceptions.</heading>
+        <text>A provision in the Articles of Organization or an Operating Agreement may eliminate or limit the monetary liability of a Manager to the Limited Liability Company or its Owners for breach of any duty established in <cite path="10|§504">section 504</cite>, except that the provision does not eliminate or limit the liability of a Manager for any of the following:</text>
+        <para>
+          <num>(1)</num>
+          <text>The receipt of a financial benefit to which the Manager is not entitled.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Liability under <cite path="10|§308">section 308</cite>.
+              </text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>A knowing violation of law.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>An act or omission occurring before the date when the provision becomes effective.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>508</num>
+        <heading>Manager or agent with interest in Company; effect; majority vote by Owners with no interest in transaction; claims.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Except as otherwise provided in an Operating Agreement, a transaction in which a Manager or agent of a Limited Liability Company is determined to have an interest shall not, because of the interest, be enjoined, be set aside, or give rise to an award of damages or other sanctions, in a proceeding by an Owner or by or in the right of the Company, if the Manager or agent interested in the transaction establishes any of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>The transaction was fair to the Company at the time entered into.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The material facts of the transaction and the Manager's or agent's interest were disclosed or known to the Managers and the Managers authorized, approved, or ratified the transaction.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>The material facts of the transaction and the Manager's or agent's interest were disclosed or known to the Owners entitled to vote and they authorized, approved, or ratified the transaction.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Except as otherwise provided in the Articles of Organization or an Operating Agreement, a transaction is authorized, approved, or ratified for purposes of subsection (1)(b) of this section if it receives the affirmative vote of a majority of the Managers that have no interest in the transaction. The presence of, or a vote cast by, a Manager with an interest in the transaction does not affect the validity of an action taken under subsection (1)(b) of this section.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Except as otherwise provided in the Articles of Organization or an Operating Agreement, a transaction is authorized, approved, or ratified for purposes of subsection (1)(c) of this section if it receives a majority of votes cast by the Owners entitled to vote that do not have an interest in the transaction.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Satisfying the requirements of subsection (1) of this section does not preclude other claims relating to a transaction in which a Manager or agent is determined to have an interest. Those claims shall be evaluated under principles of law applicable to a transaction in which a similarly situated Person does not have an interest.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>6</num>
+      <heading>Amendments to Articles of Organization</heading>
+      <section>
+        <num>601</num>
+        <heading>Articles of Organization; amendment.</heading>
+        <text>A Limited Liability Company may amend its Articles of Organization if the amendment contains only provisions that might lawfully be contained in original Articles of Organization filed at the time the amendment is made.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>602</num>
+        <heading>Articles of Organization; conditions requiring amendment.</heading>
+        <text>A Limited Liability Company shall amend its Articles of Organization if any of the following occur:</text>
+        <para>
+          <num>(a)</num>
+          <text>A change in the name of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A change in the purposes of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>A change to or from the management of the Limited Liability Company by Managers.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>A change in the maximum duration of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>A statement in the Articles of Organization has become false or erroneous, except that a change in registered office or registered agent may be made as provided for in this Act.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>603</num>
+        <heading>Articles of Organization; certificate of amendment; filing; contents.</heading>
+        <text>The Articles of Organization are amended by filing a certificate of amendment signed as provided in <cite path="10|§204">section 204</cite> that contains all of the following:</text>
+        <para>
+          <num>(a)</num>
+          <text>The name of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The date of filing of its original Articles of Organization.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The entire article or articles being amended, or the section or sections being amended if the article being amended is divided into identified sections.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>A statement that the amendment or amendments were approved by the unanimous vote of all of the Owners entitled to vote or in accordance with the terms of the Operating Agreement if an Operating Agreement authorizes amendment of the Articles of Organization by different manner.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>604</num>
+        <heading>Tribal Council Approval.</heading>
+        <text>If the Tribe is an Owner of the Limited Liability Company, any and all amendments to Articles of Organization under this Chapter must be approved by resolution of the Tribal Council.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>7</num>
+      <heading>Dissolution</heading>
+      <section>
+        <num>701</num>
+        <heading>Dissociation.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A Person ceases to be an Owner of a Limited Liability Company upon the simultaneous occurrence of and at the same time of any of the following events:</text>
+          <para>
+            <num>(a)</num>
+            <text>The Owner withdraws by voluntary act.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The Owner is removed as an Owner in accordance with the Operating Agreement or this Act.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>Unless otherwise provided in the Operating Agreement or by the written consent of all Owners at the time of the event, the Owner does any of the following:</text>
+            <para>
+              <num>(i)</num>
+              <text>Makes an assignment for the benefit of the creditors.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Files a petition in bankruptcy.</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>Becomes the subject of an order for relief under the federal bankruptcy laws or state or tribal insolvency laws.</text>
+            </para>
+            <para>
+              <num>(iv)</num>
+              <text>Fails to gain dismissal of any federal bankruptcy or state or tribal insolvency proceeding within 120 days of commencement of an involuntary proceeding.</text>
+            </para>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>Unless provided in the Operating Agreement or by the written consent of all Owners, if the Owner is an individual, either of the following occurs:</text>
+            <para>
+              <num>(i)</num>
+              <text>The Owner's death.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>The entry of an order by the Trial Court adjudicating the Owner incompetent to manage the Owner's person or estate.</text>
+            </para>
+          </para>
+          <para>
+            <num>(e)</num>
+            <text>Unless otherwise provided in the Operating Agreement or by written agreement or by the written consent of all Owners at the time, if the Owner is a trust, Corporation, partnership, or Limited Liability Company upon liquidation, dissolution, or termination.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Owners may provide in the Operating Agreement for other events the occurrence of which result in a Person ceasing to be an Owner of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Unless the Operating Agreement provides that an Owner does not have the power to withdraw by voluntary act from a Limited Liability Company, the Owner may do so at any time by giving written notice to the other Owners or as provided in the Operating Agreement. If the Owner has the power to withdraw but the withdrawal is a breach of the Operating Agreement, the Limited Liability Company may offset the damages against the amount otherwise distributable to the Owner, in addition to pursuing any remedies provided for in the Operating Agreement or otherwise available under applicable law.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>702</num>
+        <heading>Dissolution; winding up.</heading>
+        <text>A Limited Liability Company is dissolved, and its affairs shall be wound up when the first of the following occurs:</text>
+        <para>
+          <num>(a)</num>
+          <text>Automatically, if a time specified in the Articles of Organization is reached.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>If a vote of the Owners or other event specified in the Articles of Organization or in an Operating Agreement takes place.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The Owners entitled to vote unanimously vote for dissolution.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Automatically, if a decree of judicial dissolution is entered.</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>A majority of the Organizers of the Limited Liability Company vote for dissolution, if the Limited Liability Company has not commenced business; has not issued any Ownership Interests; has no debts or other liabilities; and has not received any payments, or has returned any payments it has received after deducting any amount disbursed for payment of expenses, for subscriptions for its Ownership Interests.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>703</num>
+        <heading>Dissolution by judicial decree.</heading>
+        <para>
+          <num>(1)</num>
+          <text>In a proceeding by or for an Owner, the Trial Court may order dissolution of a Limited Liability Company if any of the following is established:</text>
+          <para>
+            <num>(a)</num>
+            <text>That it is not reasonably practicable to carry on the business of the Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>That the Limited Liability Company is not acting in conformity with its Operating Agreement.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>That one or more Managers are acting or will act in a manner that is illegal, oppressive, or fraudulent.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>That one or more Owners in control of the Limited Liability Company are acting or will act in a manner that is illegal, oppressive, or fraudulent.</text>
+          </para>
+          <para>
+            <num>(e)</num>
+            <text>That Limited Liability Company assets are being misapplied or wasted.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>If the Tribe is an Owner of the Limited Liability Company, any action under this section must be brought in the Trial Court. Nothing in this section may be construed as a waiver of the Tribe's sovereign immunity from suit, and any waiver thereof must be provided explicitly in the Limited Liability Company's Operating Agreement.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>704</num>
+        <heading>Certificate of dissolution; filing; contents.</heading>
+        <para>
+          <num>(1)</num>
+          <text>When it begins winding up its affairs, a Limited Liability Company that dissolves under <cite path="10|§702|(b)">section 702(b)</cite> or <cite path="10|§702|(c)">(c)</cite> shall execute a certificate of dissolution as provided in <cite path="10|§205">section 205</cite> and file the certificate with the Administrator. The certificate of dissolution shall contain all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>The name of the Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The reason for the dissolution.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>The effective date of the dissolution, if later than the date of filing of the certificate of dissolution.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>When it begins winding up its affairs, a Limited Liability Company that dissolves under <cite path="10|§702|(e)">section 702(e)</cite> shall execute a certificate of dissolution as provided in <cite path="10|§205">section 205</cite> and file the certificate with the Administrator. The certificate of dissolution shall contain all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>The name of the Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>A statement that includes all of the following:</text>
+            <para>
+              <num>(i)</num>
+              <text>That the Limited Liability Company has not commenced business, has not issued any Ownership Interests, and has no debts or other liabilities.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>That the Limited Liability Company has not received any payments, or has returned any payments it has received after deducting any amount disbursed for payment of expenses, for subscriptions for its Ownership Interests.</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>That a majority of the Organizers of the Limited Liability Company have approved the dissolution.</text>
+            </para>
+          </para>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>705</num>
+        <heading>Winding up.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A dissolved Limited Liability Company continues its legal existence but may not carry on any business except that which is appropriate to wind up and liquidate its business.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Unless otherwise provided in its Operating Agreement:</text>
+          <para>
+            <num>(a)</num>
+            <text>The business of the Limited Liability Company may be wound up by any of the following:</text>
+            <para>
+              <num>(i)</num>
+              <text>The Owners or Managers who have authority to manage the Limited Liability Company before dissolution.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>In a judicial dissolution, the Person(s) designated by the Trial Court.</text>
+            </para>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The Persons winding up the business of the Limited Liability Company may do all of the following in the name of and on behalf of the Limited Liability Company:</text>
+            <para>
+              <num>(i)</num>
+              <text>Collect its assets.</text>
+            </para>
+            <para>
+              <num>(ii)</num>
+              <text>Prosecute and defend suits.</text>
+            </para>
+            <para>
+              <num>(iii)</num>
+              <text>Take any action necessary to settle and close the business of the Limited Liability Company.</text>
+            </para>
+            <para>
+              <num>(iv)</num>
+              <text>Dispose of and transfer the property of the Limited Liability Company.</text>
+            </para>
+            <para>
+              <num>(v)</num>
+              <text>Discharge or make provision for discharging the liabilities of the Limited Liability Company.</text>
+            </para>
+            <para>
+              <num>(vi)</num>
+              <text>Distribute to the Owners any remaining assets of the Limited Liability Company.</text>
+            </para>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Dissolution of a Limited Liability Company does not do any of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>Transfer title to the Limited Liability Company's property.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>Prevent transfer of all or part of an Owner's interest.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>Prevent commencement of a civil, criminal, administrative, or investigatory proceeding by or against the Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>Abate or suspend a civil, criminal, administrative, or investigatory proceeding pending by or against the Limited Liability Company at the time of dissolution.</text>
+          </para>
+          <para>
+            <num>(e)</num>
+            <text>Terminate the authority of the registered agent of the Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(f)</num>
+            <text>Alter the limited liability of an Owner.</text>
+          </para>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>706</num>
+        <heading>Dissolution; notice to existing claimants; contents; validity of claim not recognized; claims barred under certain conditions; "existing claim" defined; effective date of notice.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The dissolved Limited Liability Company may notify its existing claimants in writing of the dissolution at any time after the effective date of the dissolution. The written notice shall include all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>A description of the information that must be included in a claim. The Limited Liability Company may demand sufficient information to permit it to make a reasonable judgment whether the claim should be accepted or rejected.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>A mailing address where a claim may be sent.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>The deadline, which may not be less than six (6) months after the effective date of the written notice, by which the dissolved Limited Liability Company must receive the claim.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>A statement that the claim will be barred if not received by the deadline.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The giving of notice provided for in subsection (1) of this section does not constitute recognition that a Person to whom the notice is directed has a valid claim against the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>A claim against the dissolved Limited Liability Company is barred if either of the following applies:</text>
+          <para>
+            <num>(a)</num>
+            <text>If a claimant who was given written notice under subsection (1) of this section does not deliver the claim to the dissolved Limited Liability Company by the deadline.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>If a claimant whose claim was rejected by a written notice of rejection by the dissolved Limited Liability Company does not commence a proceeding to enforce the claim within ninety (90) days after the effective date of the written notice of rejection.</text>
+          </para>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>For purposes of this section, "existing claim" means any claim or right against the Limited Liability Company, liquidated or unliquidated. "Existing claim" does not mean a contingent liability or a claim based on an event occurring after the effective date of dissolution.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>For purposes of this section, the effective date of the written notice is the earliest of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>The date it is received.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>Five (5) days after its deposit in the United States mail, as evidenced by the postmark, if it is mailed postpaid and correctly addressed.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>The date shown on the return receipt, if the notice is sent by registered or certified mail, return receipt requested, and the receipt is signed by or on behalf of the addressee.</text>
+          </para>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>707</num>
+        <heading>Dissolution; publication of notice; requirements; commencing proceeding to enforce claims; claimants with known existing claims not receiving notice.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A dissolved Limited Liability Company may also publish notice of dissolution and request that Persons with claims against the Company present them in accordance with the notice.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The notice shall be in accord with all the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>Be published one (1) time in a newspaper of general circulation in the county in which the dissolved Limited Liability Company's principal place of business or registered office, is or was located.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>Describe the information that must be included in a claim and provide a mailing address where the claim may be sent. The Limited Liability Company may demand sufficient information to permit it to make a reasonable judgment whether the claim should be accepted or rejected.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>State that a claim against the Limited Liability Company will be barred unless a proceeding to enforce the claim is commenced within one (1) year after the publication date of the newspaper notice.</text>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>If the dissolved Limited Liability Company publishes a newspaper notice in accordance with subsection (2) of this section, the claim of each of the following claimants is barred unless the claimant commences a proceeding to enforce the claim against the dissolved Company within 1 year after the publication date of the newspaper:</text>
+          <para>
+            <num>(a)</num>
+            <text>A claimant who did not receive written notice under <cite path="10|§706">section 706</cite>.
+                </text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>A claimant whose claim was timely sent to the dissolved Limited Liability Company but not acted on.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>A claimant whose claim is contingent or based on an event occurring after the effective date of dissolution.</text>
+          </para>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Notwithstanding subsection (3) of this section, a claimant having an existing claim known to the Limited Liability Company at the time of publication in accordance with subsection (2) and who did not receive written notice under <cite path="10|§706">section 706</cite> is not barred from suit until six (6) months after the claimant has actual notice of the dissolution.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>708</num>
+        <heading>Winding up; Distribution of assets.</heading>
+        <text>Upon the winding up of a Limited Liability Company, the assets shall be distributed in the following order:</text>
+        <para>
+          <num>(1)</num>
+          <text>To creditors, including to the extent permitted by law, Owners, and former Owners in satisfaction of liabilities of the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Unless otherwise provided in the Operating Agreement, to Owners and former Owners in satisfaction of liabilities for Distributions under this Act.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Unless otherwise provided in the Operating Agreement, to Owners and former Owners first for the return of their Contributions in proportion to their respective values and, thereafter, in proportion to their respective rights to share in Distributions from the Limited Liability Company before dissolution.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>709</num>
+        <heading>Revival.</heading>
+        <para>
+          <num>(1)</num>
+          <text>A Limited Liability Company that has been dissolved pursuant to this Chapter may be revived by filing a certificate of revival with the Administrator.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The certificate of revival shall set forth:</text>
+          <para>
+            <num>(a)</num>
+            <text>The name of the Limited Liability Company at the time of dissolution and, if such name has changed, the name of the Limited Liability Company at the time of revival of the Company;</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The date of filing of the original Limited Liability Company;</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>A statement that the certificate of revival is filed by one (1) or more persons authorized to execute and file such certificate; and</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>Any other matters the Persons executing the certificate of revival determine to include therein.</text>
+          </para>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Upon the filing of a certificate of revival, a Limited Liability Company shall be revived with the same force and effect as if it had not been dissolved pursuant to this Chapter. Such revival shall validate all contracts, acts, matters and things made, done and performed by the Company, its Owners, Managers, employees and agents during the time of dissolution, with the same force and effect and to all intents and purposes as if the Company had not dissolved. All real and personal property, and all rights and interests, which belonged to the Company at the time of dissolution or which were acquired by the Company following the dissolution, and which were not disposed of prior to the time of its revival, shall be vested in the Company after its revival as fully as they were held by the Company at, and after, as the case may be, the time of dissolution. After its revival, the Company shall be as exclusively liable for all contracts, acts, matters and things made, done or performed in its name and on its behalf by its Owners, Managers, employees and agents prior to its revival.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>8</num>
+      <heading>Merger</heading>
+      <section>
+        <num>801</num>
+        <heading>Merger.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Unless otherwise provided in its organizational documents, one or more Limited Liability Companies formed under this Act may merge with or into one or more Limited Liability Companies as provided in the plan of merger.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Interests or shares in a Limited Liability Company that is a party to a merger may be exchanged for or converted into cash, property, obligations, or interest in the surviving Limited Liability Company.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>802</num>
+        <heading>Approval of merger.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Unless otherwise provided in the Operating Agreement, a Limited Liability Company that is a party to a proposed merger shall approve the plan of merger by an affirmative vote by all of the Owners.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Unless otherwise provided in the Operating Agreement, the Manager or Managers of a Limited Liability Company may not approve a merger without also obtaining the approval of the Limited Liability Company's Owners under subsection (1) of this section.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>All other Constituents shall approve the merger in the manner and by the vote required by the laws applicable to the Constituents and their respective organizational documents.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Each Constituent shall have any rights to abandon the merger as provided for in the plan of merger or in the laws applicable to the Constituent or its organizational documents.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>Upon approval of a merger, the Constituent shall notify its Owners, shareholders, and all others that have an ownership interest in it, of the approval and of the effective date of the merger.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>803</num>
+        <heading>Plan of merger.</heading>
+        <text>Each Limited Liability Company shall enter into a plan of merger to be approved under <cite path="10|§802">section 802</cite>.
+            </text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>804</num>
+        <heading>Articles of merger.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The surviving Limited Liability Company shall deliver to the Administrator articles of merger, executed by each party to the plan of merger, that include all of the following:</text>
+          <para>
+            <num>(a)</num>
+            <text>The name and state or jurisdiction of organization for each Constituent.</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The plan of merger.</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>The name of the surviving or resulting Limited Liability Company.</text>
+          </para>
+          <para>
+            <num>(d)</num>
+            <text>A statement as to whether the management of the surviving Limited Liability Company will be reserved to its Owners or vested in one or more Managers.</text>
+          </para>
+          <para>
+            <num>(e)</num>
+            <text>The delayed effective date of the merger, if applicable.</text>
+          </para>
+          <para>
+            <num>(f)</num>
+            <text>A statement as to whether the surviving Limited Liability Company is Tribally owned.</text>
+          </para>
+          <para>
+            <num>(g)</num>
+            <text>If Tribally owned, a statement as to whether the surviving Limited Liability Company enjoys the Tribe's sovereign immunity.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>A merger takes effect upon the effective date of the articles of merger.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>805</num>
+        <heading>Effect of merger.</heading>
+        <text>A merger has the following effects:</text>
+        <para>
+          <num>(1)</num>
+          <text>The Constituent must become a single entity, which shall be the entity designated in the plan of merger as the surviving Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Each Constituent, except the surviving Limited Liability Company, ceases to exist.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The surviving Limited Liability Company possesses all of the rights, privileges, immunities, and powers of each merged Constituent and is subject to all of the restrictions, disabilities, and duties of each merged Constituent.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>All property and all debts, including Contributions, and each interest belonging to or owed to each of the Constituents are vested in the surviving Limited Liability Company without further act.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>Title to all real estate and any interest in real estate, vested in any Constituent, does not revert and is not in any way impaired because of the merger.</text>
+        </para>
+        <para>
+          <num>(6)</num>
+          <text>The surviving Limited Liability Company has all the liabilities and obligations of each of the Constituents and any claim existing or action or proceedings pending by or against any merged Constituent may be prosecuted as if the merger had not taken place, or the surviving Limited Liability Company may be substituted in the action.</text>
+        </para>
+        <para>
+          <num>(7)</num>
+          <text>The rights of creditors and any liens on the property of any Constituent survive the merger.</text>
+        </para>
+        <para>
+          <num>(8)</num>
+          <text>The interests in a Constituent that are to be converted or exchanged into interest, cash, obligations, or other property under the terms of the plan of merger are converted and the former interest holders are entitled only to the rights provided in the plan of merger or the rights otherwise provided by law.</text>
+        </para>
+        <para>
+          <num>(9)</num>
+          <text>The Articles of Organization of the surviving Limited Liability Company is amended to the extent provided in the articles of merger.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>806</num>
+        <heading>Right to object.</heading>
+        <text>Unless otherwise provided in the Operating Agreement, upon receipt of the notice required by <cite path="10|§802">section 802</cite>, an Owner who did not vote in favor of the merger may, within twenty (20) days after the date of the notice, voluntarily dissociate from the Limited Liability Company under <cite path="10|§701">section 701</cite> and receive fair value for the Owner's Limited Liability Company interest.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>9</num>
+      <heading>Wholly Owned Limited Liability Companies</heading>
+      <section>
+        <num>901</num>
+        <heading>Tribally owned Companies; reports.</heading>
+        <para>
+          <num>(1)</num>
+          <text>There are hereby authorized to be created Limited Liability Companies wholly owned by the Tribe, with the Tribe as the sole Owner. Tribally owned Limited Liability Companies shall be created by a duly adopted resolution of the Tribal Council.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Organizer shall file in accordance with this Act. When the Organizer files the Articles of Organization of a Tribally owned Limited Liability Company, a certified copy of the resolution authorizing the formation of the Limited Liability Company and approving the Articles shall be included.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Tribally owned Limited Liability Companies shall be considered to be instrumentalities of the Tribe.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>A Tribally owned Limited Liability Company shall file annual reports with the Tribal Council concerning the Company's actions, plans, and objectives.</text>
+        </para>
+        <para>
+          <num>(5)</num>
+          <text>A Tribally owned Limited Liability Company shall be managed by a Board of Directors consisting of at least three (3) Managers.  Managers shall be nominated by the Chief of the Tribe and subject to confirmation by the Council.  For the purposes of this Chapter, "Manager" shall have the same meaning as "Director" under <cite doc="Constitution of the Upper Mattaponi Tribe" path="XVI">Article XVI of the Constitution</cite>.
+              </text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>902</num>
+        <heading>Tribally owned subsidiary.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The Managers of a Tribally owned Limited Liability Company, or the Board of Directors of a Tribal Corporation, may create a wholly owned subsidiary Limited Liability Company of such a Tribally owned Limited Liability Company or Tribal Corporation. Such subsidiary Limited Liability Companies must be authorized by a duly adopted resolution of the Tribal Council.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Organizer of such a Tribally owned subsidiary Limited Liability Company shall file in accordance with this Act. When the Organizer files the Articles of Organization and the Operating Agreement of the Tribally owned subsidiary Limited Liability Company, a certified copy of the resolution authorizing the formation of the Limited Liability Company and approving the Articles shall be included.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>Such subsidiary Limited Liability Companies shall be considered to be instrumentalities of the Tribe.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Such Limited Liability Companies shall file annual reports with the Tribal Council concerning the Company's actions, plans, and objectives.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>903</num>
+        <heading>Privileges and Immunities.</heading>
+        <para>
+          <num>(1)</num>
+          <text>The Limited Liability Companies established under this Chapter shall be considered to be instrumentalities of the Tribe, and their officers and employees considered officers and employees of the Tribe, created for the purpose of carrying out authorities and responsibilities of the Tribal Council for economic development of the Tribe and the advancement of its tribal Owners.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Such Limited Liability Companies, their managers, directors, officers and employees shall, therefore, be entitled to all of the privileges and immunities enjoyed by the Tribe, including but not limited to immunities from suit in Federal, State and Tribal courts and from Federal, State, and local taxation or regulation.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>904</num>
+        <heading>Ownership.</heading>
+        <para>
+          <num>(1)</num>
+          <text>No ownership interest in any Limited Liability Company in which the Tribe is an Owner may be alienated unless approved by resolution of the Tribal Council. Further, no ownership interest in any Tribally owned subsidiary Limited Liability Company may be alienated unless approved by a duly adopted resolution of the Managers of the parent Tribally owned Limited Liability Company or parent Tribal Corporation.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>All interests in any Tribally owned Limited Liability Company shall be held by and for the Tribe, or in the case of a wholly owned subsidiary Limited Liability Company, by the parent Tribally owned Limited Liability Company or parent Tribal Corporation. No individual member of the Tribe shall have any Personal ownership interest in any Limited Liability Company organized under this Chapter, whether by virtue of such Person's status as a member of a Tribe, as an officer of a Tribe's Government, or otherwise.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>905</num>
+        <heading>Nontribal Partners.</heading>
+        <text>Any Limited Liability Company created pursuant to this Chapter, including subsidiary Limited Liability Companies, may form or own interests or shares in partnerships, Corporations, or other Limited Liability Companies with other governmental or non-governmental entities or Persons under the laws of the Tribe or any other jurisdiction; provided, however, that the partial ownership interest in such Companies shall not diminish or affect the privileges and immunities of the Tribally owned Limited Liability Companies or Tribally owned subsidiary Limited Liability Companies created pursuant to this Chapter.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>906</num>
+        <heading>Waiver of Sovereign Immunity.</heading>
+        <text>The Limited Liability Companies established under this Chapter may only waive the privileges and immunities granted under <cite path="10|§903">section 903</cite> in the following manner:</text>
+        <para>
+          <num>(1)</num>
+          <text>The Limited Liability Company may specifically grant limited waivers of its immunity from suit and consent to be sued in the Trial Court or another court of competent jurisdiction or consent to binding arbitration pursuant to the procedures and authorities set forth in the Limited Liability Company's Operating Agreement; provided, however, that</text>
+          <para>
+            <num>(a)</num>
+            <text>any such waiver or consent to suit granted pursuant to the Limited Liability Company's Operating Agreement shall in no way extend to any action against the Tribe, nor shall it in any way be deemed a waiver of any of the rights, privileges and immunities of the Tribe;</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>any recovery against the Limited Liability Company shall be limited to the assets of the Limited Liability Company (or such portion of the Limited Liability Company's assets as further limited by the waiver or consent) and the Tribe shall not be liable for the payment or performance of any of the obligations of the Limited Liability Company, and no recourse shall be had against any assets or revenues of the Tribe in order to satisfy the obligations of the Limited Liability Company; including assets of the Tribe leased, loaned, or assigned to the Limited Liability Company for its use, without transfer of title, and</text>
+          </para>
+          <para>
+            <num>(c)</num>
+            <text>any waiver of the Limited Liability Company's immunities granted pursuant to the Limited Liability Company's Operating Agreement shall be further limited or conditioned by the terms of such waiver.</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The sovereign immunity of the Limited Liability Company shall not extend to actions against the Limited Liability Company by the Tribe acting as Owner, or, in the case of a subsidiary Limited Liability Company created pursuant to this Chapter, by the parent Limited Liability Company acting as Owner.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The Limited Liability Company must follow the method mandated above.</text>
+        </para>
+        <para>
+          <num>(4)</num>
+          <text>Nothing in this Act shall limit or impair the authority of the Tribe to separately grant a limited waiver of its own sovereign immunity, in accordance with the procedures and requirements established by the Constitution, in connection with or in support of any activity, transaction, or obligation of a Limited Liability Company established under this Chapter. Any such waiver must be expressly authorized and granted by the Tribe and shall not be implied from, or arise solely by virtue of, any waiver of immunity granted by the Limited Liability Company under this Section. The Tribe shall have no obligation to waive its sovereign immunity in support of any Limited Liability Company or its activities.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>907</num>
+        <heading>Ethical Requirements.</heading>
+        <text>Managers and Employees of Limited Liability Companies established under this Chapter shall be considered "Employees of the Tribe" for the purposes of the Upper Mattaponi Ethics Law, <cite>Upper Mattaponi Tribal Code of Law</cite>,              <cite path="4|14">Title 4. Chapter 14</cite>.
+            </text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>908</num>
+        <heading>Removal of Managers.</heading>
+        <text>Managers of Limited Liability Companies established under this Chapter may be removed from their position in the following manners:</text>
+        <para>
+          <num>(1)</num>
+          <text>The Chief of the Tribe may initiate the removal of any Manager upon thirty (30) days' notice for any reason.  A removal initiated by the Chief of the Tribe shall not take effect unless and until it is ratified by at least a majority of the Council at its next duly noticed and public meeting.  The Chief of the Tribe may not initiate the removal of so many Managers at one time such that the Board of Directors would be left without a quorum.</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The Tribal Council may remove any Manager for cause by a two-thirds (2/3) majority vote at a duly noticed and public meeting.  The Manager shall be provided thirty (30) days' notice of the scheduled vote.  For the purposes of this section, "cause" shall include: Dereliction of duties; Any act that brings disgrace upon the Tribe; Conviction of a crime involving dishonesty (traffic infractions shall not be considered crimes for this purpose); Offering or accepting a bribe; or Taking or converting company property or company opportunities for personal benefit.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>909</num>
+        <heading>Existing Tribally-Owned Limited Liability Companies.</heading>
+        <text>Notwithstanding any other provision of this Act, this Act shall not apply to any Tribally Owned Limited Liability Company established or created by resolution or other official action of the Tribal Council before the effective date of this Act. Any such Limited Liability Company shall continue to be governed by the resolution, organizing documents, Operating Agreement, and other terms and conditions under which it was established, unless the Tribal Council expressly elects, by subsequent resolution, to subject the Limited Liability Company to the provisions of this Act, in whole or in part.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>10</num>
+      <heading>Derivative Actions</heading>
+      <section>
+        <num>1001</num>
+        <heading>Jurisdiction.</heading>
+        <text>The Trial Court has jurisdiction to hear and adjudicate derivative actions as set forth in this Chapter.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>1002</num>
+        <heading>Right to bring action.</heading>
+        <text>An Owner may bring a derivative action in the name and on behalf of a Limited Liability Company to enforce a right of the Limited Liability Company or seek a remedy for an injury to the Limited Liability Company if the Limited Liability Company has failed to take appropriate action to enforce that right or remedy that injury.  An Owner may not commence or maintain a derivative action unless the Owner:</text>
+        <para>
+          <num>(1)</num>
+          <text>Was an Owner of the Limited Liability Company at the time of the act or omission complained of, or became an Owner by operation of law or pursuant to the Articles of Organization or Operating Agreement through a person who was an Owner at that time; and</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>Fairly and adequately represents the interests of the Limited Liability Company in enforcing its rights.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>1003</num>
+        <heading>Demand.</heading>
+        <para>
+          <num>(1)</num>
+          <text>Except as provided in subsection (2), an Owner may not commence a derivative action until the Owner has made a written demand on the Limited Liability Company requesting that it take suitable action and:</text>
+          <para>
+            <num>(a)</num>
+            <text>Ninety (90) days have passed since delivery of the demand;</text>
+          </para>
+          <para>
+            <num>(b)</num>
+            <text>The Limited Liability Company has rejected the demand before expiration of the ninety-day period; or</text>
+          </para>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>An Owner may commence a derivative action without making a demand if the Owner demonstrates that waiting for the Limited Liability Company to respond would result in irreparable injury to the Limited Liability Company.</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <heading>Contents of Demand.</heading>
+          <text>The demand shall describe with reasonable particularity the basis for the claim and the action requested of the Limited Liability Company.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>1004</num>
+        <heading>Pleading Requirements.</heading>
+        <text>A complaint asserting a derivative action shall state with particularity:</text>
+        <para>
+          <num>(1)</num>
+          <text>The facts establishing the Owner's standing to bring the action;</text>
+        </para>
+        <para>
+          <num>(2)</num>
+          <text>The efforts made to cause the Limited Liability Company to take the requested action, including the date and substance of any demand made on the Limited Liability Company and the date and substance of the Company's response, if any; and</text>
+        </para>
+        <para>
+          <num>(3)</num>
+          <text>The reasons for the Owner's failure to obtain the requested action or, if applicable, the reasons demand was not made, including the facts supporting any claimed exception to the demand requirement.</text>
+        </para>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>1005</num>
+        <heading>Stay.</heading>
+        <text>If the Limited Liability Company commences a good-faith investigation or other review of the allegations contained in the demand or complaint, the Trial Court may stay the derivative action for a period the Trial Court considers appropriate.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>1006</num>
+        <heading>Settlement or Dismissal.</heading>
+        <text>A derivative action may not be dismissed or settled without the approval of the Trial Court. The Trial Court may require notice to the Owners in the manner and to the extent the Court considers appropriate.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>1007</num>
+        <heading>Recovery.</heading>
+        <text>Any monetary or other recovery obtained in a derivative action shall belong to the Limited Liability Company, except that the Trial Court may award the plaintiff reasonable expenses, including reasonable attorney's fees, if the action results in a substantial benefit to the Limited Liability Company.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>1008</num>
+        <heading>Costs and Attorney's Fees.</heading>
+        <text>Upon termination of a derivative action, the Trial Court may require the plaintiff to pay the reasonable expenses, including reasonable attorney's fees, incurred by a defendant or by the Limited Liability Company if the Trial Court finds that the action was commenced or maintained without reasonable cause or that the plaintiff did not fairly and adequately represent the interests of the Limited Liability Company.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+      <section>
+        <num>1009</num>
+        <heading>Foreign Companies.</heading>
+        <text>Nothing in this Chapter grants jurisdiction to the Trial Court to adjudicate the internal affairs of a foreign Limited Liability Company or other foreign business entity except as otherwise authorized by Tribal law.</text>
+        <annotations>
+          <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
+        </annotations>
+      </section>
+    </container>
+    <annotation app="2026-12-18" doc="Upper Mattaponi Tribe Bill No. 2026-04" eff="2026-12-18" path="attachments|law" target-path="" type="History"/>
   </container>
   <xi:include href="./13.xml"/>
   <xi:include href="./18.xml"/>

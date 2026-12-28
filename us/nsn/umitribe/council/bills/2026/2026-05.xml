@@ -51,7 +51,7 @@
     <text>The foregoing Act was duly voted upon by the Council on the 17<sup>th</sup> day of December, 2026, at a General Meeting with a vote of  <u>7</u> in favor and <u>0</u> opposed, <u>0</u> abstaining, and <u>0</u> absent, pursuant to the authority vested in the Council by the <cite doc="Constitution of the Upper Mattaponi Tribe">Constitution of the Upper Mattaponi Tribe</cite>.</text>
   </procedural-data>
   <attachment id="law">
-    <codify:insert path="4" after="14">
+    <codify:insert path="4" after="14" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|15">
       <container>
         <prefix>Chapter</prefix>
         <num>15</num>
@@ -63,31 +63,31 @@
       <num>15</num>
       <heading>Anti-Harassment and Community Protection Act of the Upper Mattaponi Tribe</heading>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1501"/>
         <num>1501</num>
         <heading>Title</heading>
         <text>This Act shall be known as the "Anti-Harassment and Community Protection Act of the Upper Mattaponi Tribe."</text>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1502"/>
         <num>1502</num>
         <heading>Authority</heading>
         <text>This Act is enacted pursuant to the inherent sovereign authority of the Upper Mattaponi Tribe and <cite doc="Constitution of the Upper Mattaponi Tribe" path="VII">Article VII of the Constitution</cite> authorizing the Council to enact laws necessary for the governance, safety, and welfare of the Tribe and its citizens.</text>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1503"/>
         <num>1503</num>
         <heading>Purpose</heading>
         <text>The purpose of this Act is to protect Tribal citizens, employees, officials, and participants in Tribally sponsored programs or events from harassment, intimidation, stalking, disruptive conduct, and digital harassment. The Council further declares that the orderly conduct of Tribal government requires an environment in which individuals may participate in Tribal programs, meetings, and services without fear of intimidation or abuse. This Act is intended to preserve community safety, promote respectful engagement within Tribal governance, and ensure that Tribal government operations and events may proceed in an orderly and dignified manner consistent with the cultural values and traditions of the Upper Mattaponi Tribe.</text>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1504"/>
         <num>1504</num>
         <heading>Jurisdiction and Consent</heading>
         <text>This Act applies to all persons and conduct within the Territory of the Tribe and to all persons participating in or attending any Tribally sponsored event, program, or service within the Territory. Pursuant to <cite doc="Constitution of the Upper Mattaponi Tribe" path="V">Article V of the Constitution</cite>, any person who enters the Territory is deemed to have consented to the Jurisdiction of the Tribe, and this Act shall fully apply to citizens and non-citizens alike as permitted by Tribal law.</text>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1505"/>
         <num>1505</num>
         <heading>Definitions</heading>
         <text>For purposes of this Act, the following definitions shall apply.</text>
@@ -114,7 +114,7 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1506"/>
         <num>1506</num>
         <heading>Prohibited Conduct</heading>
         <para>
@@ -131,7 +131,7 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1507"/>
         <num>1507</num>
         <heading>Protection of Tribal Meetings and Government Proceedings</heading>
         <para>
@@ -148,7 +148,7 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1508"/>
         <num>1508</num>
         <heading>Immediate Administrative Suspension</heading>
         <para>
@@ -161,7 +161,7 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1509"/>
         <num>1509</num>
         <heading>Notice</heading>
         <para>
@@ -174,7 +174,7 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1510"/>
         <num>1510</num>
         <heading>Hearing Before Ethics Commission</heading>
         <para>
@@ -187,7 +187,7 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1511"/>
         <num>1511</num>
         <heading>Sanction</heading>
         <para>
@@ -204,13 +204,13 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1512"/>
         <num>1512</num>
         <heading>Appeal</heading>
         <text>A final decision of the Ethics Commission under this Act may be appealed to the Upper Mattaponi Trial Court within thirty (30) days of the decision in accordance with <cite doc="Upper Mattaponi Tribal Code of Law" path="4|§1408">Section 1408</cite> of this Title. Review by the Trial Court in such appeals under this Act shall be limited to determining whether the Commission abused its discretion, violated constitutional rights, or issued a decision unsubstantiated by evidence.</text>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1513"/>
         <num>1513</num>
         <heading>Removal and Temporary Exclusion</heading>
         <para>
@@ -260,7 +260,7 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1514"/>
         <num>1514</num>
         <heading>Limitations</heading>
         <para>
@@ -277,13 +277,13 @@
         </para>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1515"/>
         <num>1515</num>
         <heading>No Waiver of Sovereign Immunity</heading>
         <text>Nothing in this Act shall be construed as a waiver of the sovereign immunity of the Tribe, the Chief, or any Tribal governmental entity, official, or employee.</text>
       </section>
       <section>
-        <codify:insert path="|4|15"/>
+        <codify:insert path="|4|15" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="4|§1516"/>
         <num>1516</num>
         <heading>Severability</heading>
         <text>If any provision of this Act or its application to any person or circumstance is held invalid, the remainder of the Act shall not be affected and shall remain in full force and effect.</text>

@@ -53,7 +53,7 @@
     </text>
   </procedural-data>
   <attachment id="law">
-    <codify:insert after="5">
+    <codify:insert after="5" codified:doc="Upper Mattaponi Tribal Code of Law" codified:path="10|§101|annos">
       <container>
         <prefix>Title</prefix>
         <num>10</num>
