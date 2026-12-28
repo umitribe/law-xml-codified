@@ -1,0 +1,293 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="https://open.law/schemas/library" xmlns:codify="https://open.law/schemas/codify" xmlns:codified="https://open.law/schemas/codified" xmlns:xi="http://www.w3.org/2001/XInclude" id="Upper Mattaponi Tribe Bill No. 2026-05" codify:doc="Upper Mattaponi Tribal Code of Law">
+  <num>2026-05</num>
+  <heading>Anti-Harassment and Community Protection Act of the Upper Mattaponi Tribe</heading>
+  <meta>
+    <effective>2026-12-18</effective>
+    <history>
+      <adopted>2026-12-17</adopted>
+    </history>
+    <citations>
+      <citation type="res" url="./adopted/2026-05.pdf">Bill No. 2026-05</citation>
+    </citations>
+  </meta>
+  <text>An Act related to public safety in the Upper Mattaponi Tribe; providing for definitions; providing for protections for Tribal citizens, employees, officials, and participants in Tribally sponsored events from harassment, intimidation, and disruption; establishing procedures for enforcement; and providing an effective date.</text>
+  <text>At a duly called General Meeting of the Upper Mattaponi Tribal Council held this 17<sup>th</sup> day of December, 2026, the following Resolution and Law were adopted.</text>
+  <recitals>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>On July 22, 2023, the citizens of the Upper Mattaponi Tribe ("Tribe") voted to adopt a new constitution to assert the Tribe's sovereign authority and reorganize the Tribe to exercise its full governmental authority in a fair and equitable manner; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Council of the Upper Mattaponi Tribe ("Council") is vested with the authority to enact laws pursuant to <cite doc="Constitution of the Upper Mattaponi Tribe" path="VII|4|(a)">Article VII, Section 4(a) of the Constitution of the Upper Mattaponi Tribe</cite> ("Constitution"); and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text><cite doc="Constitution of the Upper Mattaponi Tribe" path="V">Article V of the Constitution</cite> extends the Tribe's Jurisdiction to all persons, property, and activities within the Territory and provides that anyone who enters the Territory is deemed to have consented to the Jurisdiction of the Tribe; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Council finds it necessary to enact laws to protect the health, safety, and welfare of the citizens and employees of the Tribe and the integrity of Tribal governance, and further finds that the Tribe has a compelling governmental interest in protecting Tribal employees, officials, citizens, and participants at Tribally sponsored events from harassment, intimidation, disruption, and digital abuse; and,</text>
+    </recital>
+    <recital>
+      <conjunction>WHEREAS,</conjunction>
+      <text>the Council finds it necessary to define harassment, including digital harassment, and to establish fair procedures for temporary suspension from Tribal funding sources and programming to protect the peace, safety, and orderly functioning of the community;</text>
+    </recital>
+    <recital>
+      <conjunction>BE IT ENACTED BY THE COUNCIL OF THE UPPER MATTAPONI TRIBE:</conjunction>
+    </recital>
+  </recitals>
+  <section>
+    <num>1</num>
+    <text>NEW LAW.	New chapter of law to be codified as <cite doc="Upper Mattaponi Tribal Code of Law" path="4|15">Chapter 15 of Title 4</cite> in the <cite doc="Upper Mattaponi Tribal Code of Law">Upper Mattaponi Code of Law</cite> to read as provided in the attached provisions.</text>
+  </section>
+  <section>
+    <num>2</num>
+    <text>This Act shall become effective immediately upon completion of the Legislative Process established by <cite doc="Constitution of the Upper Mattaponi Tribe" path="VII|5">Article VII, Section 5 of the Constitution of the Upper Mattaponi Tribe</cite>.</text>
+  </section>
+  <procedural-data>
+    <text class="center">CERTIFICATION</text>
+    <text>The foregoing Act was duly voted upon by the Council on the 17<sup>th</sup> day of December, 2026, at a General Meeting with a vote of  <u>7</u> in favor and <u>0</u> opposed, <u>0</u> abstaining, and <u>0</u> absent, pursuant to the authority vested in the Council by the <cite doc="Constitution of the Upper Mattaponi Tribe">Constitution of the Upper Mattaponi Tribe</cite>.</text>
+  </procedural-data>
+  <attachment id="law">
+    <codify:insert path="4" after="14">
+      <container>
+        <prefix>Chapter</prefix>
+        <num>15</num>
+        <heading>Anti-Harassment and Community Protection Act of the Upper Mattaponi Tribe</heading>
+      </container>
+    </codify:insert>
+    <container>
+      <prefix>Chapter</prefix>
+      <num>15</num>
+      <heading>Anti-Harassment and Community Protection Act of the Upper Mattaponi Tribe</heading>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1501</num>
+        <heading>Title</heading>
+        <text>This Act shall be known as the "Anti-Harassment and Community Protection Act of the Upper Mattaponi Tribe."</text>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1502</num>
+        <heading>Authority</heading>
+        <text>This Act is enacted pursuant to the inherent sovereign authority of the Upper Mattaponi Tribe and <cite doc="Constitution of the Upper Mattaponi Tribe" path="VII">Article VII of the Constitution</cite> authorizing the Council to enact laws necessary for the governance, safety, and welfare of the Tribe and its citizens.</text>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1503</num>
+        <heading>Purpose</heading>
+        <text>The purpose of this Act is to protect Tribal citizens, employees, officials, and participants in Tribally sponsored programs or events from harassment, intimidation, stalking, disruptive conduct, and digital harassment. The Council further declares that the orderly conduct of Tribal government requires an environment in which individuals may participate in Tribal programs, meetings, and services without fear of intimidation or abuse. This Act is intended to preserve community safety, promote respectful engagement within Tribal governance, and ensure that Tribal government operations and events may proceed in an orderly and dignified manner consistent with the cultural values and traditions of the Upper Mattaponi Tribe.</text>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1504</num>
+        <heading>Jurisdiction and Consent</heading>
+        <text>This Act applies to all persons and conduct within the Territory of the Tribe and to all persons participating in or attending any Tribally sponsored event, program, or service within the Territory. Pursuant to <cite doc="Constitution of the Upper Mattaponi Tribe" path="V">Article V of the Constitution</cite>, any person who enters the Territory is deemed to have consented to the Jurisdiction of the Tribe, and this Act shall fully apply to citizens and non-citizens alike as permitted by Tribal law.</text>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1505</num>
+        <heading>Definitions</heading>
+        <text>For purposes of this Act, the following definitions shall apply.</text>
+        <para>
+          <num>(A)</num>
+          <text><strong>"Harassment"</strong> means a pattern of conduct directed at a specific person that would cause a reasonable person to feel intimidated, threatened, seriously alarmed, or substantially distressed. Harassment may include repeated unwanted contact after notice to cease, stalking behavior, intimidation intended to discourage participation in Tribal governance or community activities, or other conduct that substantially interferes with another person's sense of safety or well-being.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <text><strong>"Digital harassment"</strong> means harassment conducted through electronic or online means, including but not limited to repeated unwanted electronic communications, social media targeting, online threats, publication of private identifying information without consent, impersonation intended to harass or intimidate, or the use of digital platforms to encourage or coordinate harassment of another person.</text>
+          <text>In investigating alleged digital harassment, the Tribe shall respect and protect the privacy rights guaranteed by <cite doc="Constitution of the Upper Mattaponi Tribe" path="II|1|(f)">Article II, Section 1(f) of the Constitution</cite>. This Act does not authorize unreasonable searches or seizures of electronic information. Any compelled access to private electronic or telecommunications information shall occur only pursuant to lawful process consistent with the Constitution and Tribal court procedures.</text>
+        </para>
+        <para>
+          <num>(C)</num>
+          <text><strong>"Disruptive conduct"</strong> means behavior that materially interferes with the orderly conduct of a Tribally sponsored meeting, program, hearing, or event after a clear warning to cease such behavior has been given by a presiding official or authorized Tribal representative.</text>
+        </para>
+        <para>
+          <num>(D)</num>
+          <text><strong>"Tribal event"</strong> means any meeting, gathering, program, service, or activity organized, sponsored, administered, or funded by the Upper Mattaponi Tribe.</text>
+        </para>
+        <para>
+          <num>(E)</num>
+          <text><strong>"Tribal digital platform"</strong> means any online forum, website, social media page, or electronic communication system administered or controlled by the Tribe.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1506</num>
+        <heading>Prohibited Conduct</heading>
+        <para>
+          <num>(A)</num>
+          <text>No person shall engage in harassment, intimidation, stalking, or digital harassment directed toward any Tribal citizen, employee, or official. No person shall repeatedly contact another individual after being clearly directed to cease such contact, nor shall any person engage in threats, intimidation, or other conduct reasonably likely to place another person in fear for their safety or well-being.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <text>No person shall materially disrupt the orderly conduct of a Tribally sponsored meeting, program, or event after being warned to cease such conduct by a presiding official. It shall also be a violation of this Act to publish or distribute private personal information for the purpose of harassment or intimidation, or to retaliate against any person for reporting harassment or participating in an investigation under this Act.</text>
+        </para>
+        <para>
+          <num>(C)</num>
+          <text>No person shall interfere with or obstruct Tribal officials or employees in the lawful performance of their duties through harassment, intimidation, or disruptive conduct.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1507</num>
+        <heading>Protection of Tribal Meetings and Government Proceedings</heading>
+        <para>
+          <num>(A)</num>
+          <text>The Tribe has a compelling governmental interest in maintaining order, safety, and respectful participation in meetings of the Council, General Citizenship Meetings, hearings before Tribal boards or commissions, and any other official proceedings of the Tribal government.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <text>The presiding officer of any such meeting or proceeding shall have authority to maintain order and decorum and may direct any person engaging in disruptive conduct, harassment, intimidation, or threats to cease such behavior. If the person refuses to comply with such direction, the presiding officer may order the individual to leave the meeting or proceeding. If the individual refuses to leave, the presiding officer may direct Tribal law enforcement or other authorized Tribal personnel to remove the individual.</text>
+        </para>
+        <para>
+          <num>(C)</num>
+          <text>Removal from a meeting under this section shall not preclude further action under this Act if the conduct constitutes harassment, intimidation, or other prohibited conduct.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1508</num>
+        <heading>Immediate Administrative Suspension</heading>
+        <para>
+          <num>(A)</num>
+          <text>Upon reasonable belief that a person has violated this Act and that immediate action is necessary to protect the safety of individuals or the orderly functioning of Tribal government, the Chief or the Chief's designee may issue written notice temporarily suspending the individual from participation in Tribal funding sources, Tribal programs, and/or Tribally sponsored events. Such administrative suspension shall not exceed fourteen (14) days unless reviewed pursuant to the procedures set forth in this Act. An administrative suspension issued under this section is a temporary protective measure and shall not be considered a final determination of wrongdoing.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <text>Consistent with <cite doc="Constitution of the Upper Mattaponi Tribe" path="VI">Article VI</cite> and <cite doc="Constitution of the Upper Mattaponi Tribe" path="VIII|4|(a)">Article VIII, Section 4(a) of the Constitution</cite>, the Chief's emergency action under this section is executive in nature and temporary and shall be subject to prompt review through the Ethics Commission hearing process and judicial review as provided herein.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1509</num>
+        <heading>Notice</heading>
+        <para>
+          <num>(A)</num>
+          <text>Written notice of suspension shall be provided to the individual and shall include a statement of the factual allegations supporting the action, the proposed scope and duration of the suspension, and notice of the right to a hearing before the Ethics Commission.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <text>All actions taken under this Act shall provide due process of law and equal protection as required by <cite doc="Constitution of the Upper Mattaponi Tribe" path="II|1|(p)">Article II, Section 1(p) of the Constitution</cite>, including timely notice of allegations, a meaningful opportunity to be heard, and a reasoned written decision when sanctions are imposed.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1510</num>
+        <heading>Hearing Before Ethics Commission</heading>
+        <para>
+          <num>(A)</num>
+          <text>The Ethics Commission shall conduct an informal hearing within fourteen (14) days of the suspension. The hearing shall be conducted in accordance with procedures consistent with the Tribe's Ethics Law governing the authority and procedures of the Ethics Commission.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <text>At the hearing, the Tribe shall bear the burden of proving a preponderance of the evidence that a violation of this Act occurred. The respondent shall have the opportunity to present testimony, evidence, and argument in response to the allegations.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1511</num>
+        <heading>Sanction</heading>
+        <para>
+          <num>(A)</num>
+          <text>If the Ethics Commission determines that a violation of this Act has occurred, the Commission may suspend an individual from eligibility for Tribal funding sources, and/or suspension from participation in Tribal programs for a period not to exceed one (1) calendar year.  The Commission may consider other sanctions based upon the nature and severity of the violation including but not limited to a written warning, removal from a Tribal meeting or event, issuance of a no-contact directive on lands where Tribal jurisdiction is established.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <text>In determining the appropriate sanction, the Commission may consider any relevant information including but not limited to the seriousness of the conduct, the extent of harm caused, whether the conduct was repeated, and whether the individual has previously violated this Act.</text>
+        </para>
+        <para>
+          <num>(C)</num>
+          <text>At no point in time following a suspension shall a Tribal citizen be denied medical care at Tribally operated medical facilities if they possess a verified appointment for services.  Additionally, at no point in time following a suspension shall a Tribal citizen be denied access to enrollment services such as obtaining a Tribal identification card or registering a new Tribal citizen if they possess a verified appointment for services.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1512</num>
+        <heading>Appeal</heading>
+        <text>A final decision of the Ethics Commission under this Act may be appealed to the Upper Mattaponi Trial Court within thirty (30) days of the decision in accordance with <cite doc="Upper Mattaponi Tribal Code of Law" path="4|§1408">Section 1408</cite> of this Title. Review by the Trial Court in such appeals under this Act shall be limited to determining whether the Commission abused its discretion, violated constitutional rights, or issued a decision unsubstantiated by evidence.</text>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1513</num>
+        <heading>Removal and Temporary Exclusion</heading>
+        <para>
+          <num>(A)</num>
+          <heading>Authority for Removal and Exclusion.</heading>
+          <text>Upon reasonable belief that a person has violated this Act and that immediate action is necessary to protect the safety of individuals or the orderly functioning of Tribal government, the Chief or the Chief's designee may direct the individual to leave the Tribal property or Tribal event.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <heading>Exclusion Order.</heading>
+          <text>The Chief or the Chief's designee may issue a written exclusion order prohibiting the individual from entering or remaining on Tribal property for a period not exceeding fourteen (14) calendar days.  An exclusion order shall identify the individual subject to the order, describe the conduct supporting the order, identify the property or locations from which the individual is excluded, state the duration of the exclusion, and provide notice of the individual's right to seek review as provided by this Section.</text>
+        </para>
+        <para>
+          <num>(C)</num>
+          <heading>Oral Removal Order.</heading>
+          <text>When circumstances require immediate action to protect an individual or prevent disruption, the Chief or the Chief's designee may issue an oral directive requiring the individual to leave Tribal property or an event. The Chief or the Chief's designee shall provide written confirmation of the directive and any resulting exclusion order as soon as reasonably practicable.</text>
+        </para>
+        <para>
+          <num>(D)</num>
+          <heading>Temporary Restraining Order.</heading>
+          <para>
+            <num>(1)</num>
+            <text>When the Chief or the Chief's designee determines that an exclusion period exceeding fourteen (14) days is necessary to protect Tribal employees, officials, citizens, visitors, Tribal property, or the operation of Tribal Government, programs, facilities, or events, the Chief may petition the Trial Court for a Temporary Restraining Order or other appropriate injunctive relief.</text>
+          </para>
+          <para>
+            <num>(2)</num>
+            <text>The petition shall identify the individual against whom relief is sought, describe the conduct giving rise to the request, explain why continued exclusion is necessary, and specify the property, locations, or activities for which exclusion is requested.</text>
+          </para>
+          <para>
+            <num>(3)</num>
+            <text>The Chief or the Chief's designee shall be required to show that there is sufficient grounds for the requested relief under the applicable standards and procedures governing temporary restraining orders and injunctive relief. The Trial Court shall determine whether to grant, deny, or modify the requested relief.</text>
+          </para>
+          <para>
+            <num>(4)</num>
+            <text>Any Temporary Restraining Order issued pursuant to this Section shall specify its duration, scope, and conditions, and shall remain subject to further order of the Trial Court.</text>
+          </para>
+        </para>
+        <para>
+          <num>(E)</num>
+          <heading>Required Access to Tribal Property.</heading>
+          <text>An exclusion order or Temporary Restraining Order under this Section shall not prohibit an individual from entering Tribal property when necessary to attend a scheduled court proceeding, comply with legal process, or obtain essential Tribal services, unless the Trial Court expressly orders otherwise. The Chief or the Chief's designee may establish reasonable conditions for such access to protect the safety of others.</text>
+        </para>
+        <para>
+          <num>(F)</num>
+          <heading>Enforcement.</heading>
+          <text>The Chief or the Chief's designee may direct Tribal law enforcement or other authorized Tribal personnel to assist in enforcing a lawful removal or exclusion order issued under this Section. An individual who refuses to comply with a lawful directive to leave Tribal property may be subject to further action as authorized by Tribal law.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1514</num>
+        <heading>Limitations</heading>
+        <para>
+          <num>(A)</num>
+          <text>This Act shall be construed and applied consistent with the freedoms of speech, expression, press, peaceful assembly, and petition guaranteed by <cite doc="Constitution of the Upper Mattaponi Tribe" path="II|1|(b)">Article II, Section 1(b) of the  Constitution</cite>. Nothing in this Act shall be interpreted to prohibit vigorous debate, criticism of public officials, advocacy, or the lawful expression of viewpoints. However, threats, intimidation, targeted harassment, stalking, and material disruption of Tribal meetings or events after warning are conduct-based violations that fall outside protected activity and may be regulated to protect the safety and welfare of the community and the orderly functioning of Tribal government.</text>
+        </para>
+        <para>
+          <num>(B)</num>
+          <text>Enforcement of this Act shall be administered in a manner consistent with the equal protection and nondiscrimination guarantees of <cite doc="Constitution of the Upper Mattaponi Tribe" path="II|1|(p)">Article II, Section 1(p)</cite> and <cite doc="Constitution of the Upper Mattaponi Tribe" path="II|1|(u)">(u)</cite> of the Constitution, and shall not be applied selectively or in a manner that singles out individuals for punishment without due process.</text>
+        </para>
+        <para>
+          <num>(C)</num>
+          <text>Nothing in this Act shall be construed to limit, restrict, or preclude the investigation or prosecution of any individual under the criminal laws of the Tribe for conduct that also constitutes grounds for suspension from Tribal programs, exclusion or removal from Tribal property, or any other administrative action authorized under this Act. Any administrative action taken under this Act shall be separate from, and shall not preclude, criminal proceedings arising from the same conduct.</text>
+        </para>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1515</num>
+        <heading>No Waiver of Sovereign Immunity</heading>
+        <text>Nothing in this Act shall be construed as a waiver of the sovereign immunity of the Tribe, the Chief, or any Tribal governmental entity, official, or employee.</text>
+      </section>
+      <section>
+        <codify:insert path="|4|15"/>
+        <num>1516</num>
+        <heading>Severability</heading>
+        <text>If any provision of this Act or its application to any person or circumstance is held invalid, the remainder of the Act shall not be affected and shall remain in full force and effect.</text>
+      </section>
+    </container>
+  </attachment>
+</document>
